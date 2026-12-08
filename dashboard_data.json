@@ -1,7 +1,7 @@
 {
  "paper": true,
- "generated_at": "2026-12-08T23:00:01+01:00",
- "data_asof": "2026-12-08T23:00:01+01:00",
+ "generated_at": "2026-12-08T23:00:14+01:00",
+ "data_asof": "2026-12-08T23:00:14+01:00",
  "start_sol": 20.0,
  "cash_sol": 18.64024160022307,
  "equity_sol": 18.64024160022307,
@@ -14,39 +14,40 @@
  "open_positions": 0,
  "win_rate": 0.4444444444444444,
  "last_poll": {
-  "timestamp": "2026-12-08T23:00:01+01:00",
+  "timestamp": "2026-12-08T23:00:14+01:00",
   "mode": "24/7",
-  "slot": 479152374,
+  "slot": 479152445,
   "wallets_polled": 60,
   "wallets_total": 60,
   "eligible_wallets": 56,
   "baseline_wallets": 0,
-  "parsed_transactions": 3,
-  "new_swap_events": 1,
+  "parsed_transactions": 0,
+  "new_swap_events": 0,
   "convergence_signals": 7,
   "backlog_wallets": [
-   "Ozark"
+   "Fz7",
+   "Ozark",
+   "Ramset",
+   "Shawty"
   ],
   "errors": [],
   "wallet_errors": [],
   "wallets_due": 60,
   "wallets_skipped_by_tier": 0,
   "sol_usd": 59.84,
-  "market_data_at": "2026-12-08T22:59:59+01:00",
+  "market_data_at": "2026-12-08T23:00:14+01:00",
   "rpc_calls": {
    "getSlot": 1,
-   "http:solana-rpc.publicnode.com": 7,
+   "http:solana-rpc.publicnode.com": 4,
    "getSignaturesForAddress": 60,
-   "batch_http": 6,
-   "getTransaction": 3,
-   "DexScreener": 8,
-   "GeckoTerminal": 2
+   "batch_http": 3,
+   "DexScreener": 8
   },
   "poll_interval_s": 15,
   "prev_cycle_s": 4.5,
   "rpc_429s": 0,
   "self_bias": {
-   "at": "2026-12-08T22:59:59+01:00",
+   "at": "2026-12-08T23:00:14+01:00",
    "watch": 198,
    "prefilter_pass": 1,
    "candles_checked": 1,
@@ -67,12 +68,12 @@
   },
   "position_monitor": "alive",
   "last_mark": {
-   "timestamp": "2026-12-08T23:00:00+01:00",
+   "timestamp": "2026-12-08T23:00:12+01:00",
    "ok": false,
    "positions": 0,
    "interval_target_s": 1.0,
    "note": "idle: no open positions",
-   "elapsed_s": 0.022
+   "elapsed_s": 0.025
   }
  },
  "positions": [],
@@ -1008,7 +1009,7 @@
  ],
  "equity": [
   {
-   "timestamp": "2026-12-06T20:05:48+01:00",
+   "timestamp": "2026-12-06T20:06:03+01:00",
    "equity_sol": 18.085686310175593,
    "stale": false
   },
@@ -5776,9 +5777,71 @@
    "timestamp": "2026-12-08T23:00:01+01:00",
    "equity_sol": 18.64024160022307,
    "stale": false
+  },
+  {
+   "timestamp": "2026-12-08T23:00:14+01:00",
+   "equity_sol": 18.64024160022307,
+   "stale": false
   }
  ],
  "decisions": [
+  {
+   "timestamp": "2026-12-08T23:00:14+01:00",
+   "paper": true,
+   "action": "POLL",
+   "reason": "60/60 wallets checked; 0 new swaps; 7 convergence signals",
+   "mode": "24/7",
+   "slot": 479152445,
+   "wallets_polled": 60,
+   "wallets_total": 60,
+   "eligible_wallets": 56,
+   "baseline_wallets": 0,
+   "parsed_transactions": 0,
+   "new_swap_events": 0,
+   "convergence_signals": 7,
+   "backlog_wallets": [
+    "Fz7",
+    "Ozark",
+    "Ramset",
+    "Shawty"
+   ],
+   "errors": [],
+   "wallet_errors": [],
+   "wallets_due": 60,
+   "wallets_skipped_by_tier": 0,
+   "sol_usd": 59.84,
+   "market_data_at": "2026-12-08T23:00:14+01:00",
+   "rpc_calls": {
+    "getSlot": 1,
+    "http:solana-rpc.publicnode.com": 4,
+    "getSignaturesForAddress": 60,
+    "batch_http": 3,
+    "DexScreener": 8
+   },
+   "poll_interval_s": 15,
+   "prev_cycle_s": 4.5,
+   "rpc_429s": 0,
+   "self_bias": {
+    "at": "2026-12-08T23:00:14+01:00",
+    "watch": 198,
+    "prefilter_pass": 1,
+    "candles_checked": 1,
+    "signals": 0,
+    "entered": [],
+    "rejected": [],
+    "skips": {
+     "extended 24h": 2,
+     "MC outside window": 134,
+     "liquidity floor": 27,
+     "not a graduated PumpSwap/SOL pair": 24,
+     "no X or Telegram": 4,
+     "market cap unknown": 1,
+     "vertical 1h": 1,
+     "pool older than 5 days": 2,
+     "no fresh basing breakout": 1
+    }
+   }
+  },
   {
    "timestamp": "2026-12-08T23:00:01+01:00",
    "paper": true,
@@ -8891,41 +8954,6 @@
    "mint": "EzP3Mebqv3r23LWa9DSVo8nqj4DZBWGziQCfTjcFpump",
    "market_cap": null,
    "why": "Tracked wallet buy: Fz7"
-  },
-  {
-   "timestamp": "2026-12-08T22:46:00+01:00",
-   "paper": true,
-   "action": "POLL",
-   "reason": "60/60 wallets checked; 1 new swaps; 3 convergence signals",
-   "mode": "24/7",
-   "slot": 479148422,
-   "wallets_polled": 60,
-   "wallets_total": 60,
-   "eligible_wallets": 47,
-   "baseline_wallets": 0,
-   "parsed_transactions": 2,
-   "new_swap_events": 1,
-   "convergence_signals": 3,
-   "backlog_wallets": [
-    "Ozark"
-   ],
-   "errors": [],
-   "wallet_errors": [],
-   "wallets_due": 60,
-   "wallets_skipped_by_tier": 0,
-   "sol_usd": 59.95,
-   "market_data_at": "2026-12-08T22:46:00+01:00",
-   "rpc_calls": {
-    "getSlot": 1,
-    "http:solana-rpc.publicnode.com": 6,
-    "getSignaturesForAddress": 60,
-    "batch_http": 5,
-    "getTransaction": 2,
-    "DexScreener": 1
-   },
-   "poll_interval_s": 15,
-   "prev_cycle_s": 1.6,
-   "rpc_429s": 0
   }
  ],
  "wallets": [
@@ -11511,13 +11539,13 @@
    "pnl_sol_30d": 3224.2,
    "win_rate": 0.7420066152149944,
    "last_activity": "2026-12-08T22:58:51+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 6,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-10-25T22:20:00+01:00",
-   "stats_age_days": 44.02780017887829,
+   "stats_age_days": 44.02794835934485,
    "stats_stale": true
   },
   {
@@ -11528,13 +11556,13 @@
    "pnl_sol_30d": 642.9,
    "win_rate": 0.5220338983050847,
    "last_activity": "2026-12-08T03:29:50+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-10-25T22:20:00+01:00",
-   "stats_age_days": 44.02780017887829,
+   "stats_age_days": 44.02794835934485,
    "stats_stale": true
   },
   {
@@ -11545,13 +11573,13 @@
    "pnl_sol_30d": 554.9,
    "win_rate": 0.5729166666666666,
    "last_activity": "2026-12-08T21:25:41+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-10-25T22:20:00+01:00",
-   "stats_age_days": 44.02780017887829,
+   "stats_age_days": 44.02794835934485,
    "stats_stale": true
   },
   {
@@ -11562,13 +11590,13 @@
    "pnl_sol_30d": 229.6,
    "win_rate": 0.6237623762376238,
    "last_activity": "2026-12-08T20:59:04+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-10-25T22:20:00+01:00",
-   "stats_age_days": 44.02780017887829,
+   "stats_age_days": 44.02794835934485,
    "stats_stale": true
   },
   {
@@ -11579,13 +11607,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T21:50:29+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 1,
    "copy_pnl_sol": -0.6804688737594762,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 29.996550178878284,
+   "stats_age_days": 29.996698359344844,
    "stats_stale": true
   },
   {
@@ -11596,13 +11624,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T22:49:29+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 29.996550178878284,
+   "stats_age_days": 29.996698359344844,
    "stats_stale": true
   },
   {
@@ -11613,13 +11641,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T22:55:04+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 1,
    "copies": 1,
    "copy_pnl_sol": 0.015493794076896494,
    "copy_wins": 1,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 29.996550178878284,
+   "stats_age_days": 29.996698359344844,
    "stats_stale": true
   },
   {
@@ -11630,13 +11658,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-07T08:03:25+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 29.996550178878284,
+   "stats_age_days": 29.996698359344844,
    "stats_stale": true
   },
   {
@@ -11647,13 +11675,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T11:35:37+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 29.996550178878284,
+   "stats_age_days": 29.996698359344844,
    "stats_stale": true
   },
   {
@@ -11664,13 +11692,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T22:47:04+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 10,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 29.996550178878284,
+   "stats_age_days": 29.996698359344844,
    "stats_stale": true
   },
   {
@@ -11681,13 +11709,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T22:53:37+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 29.996550178878284,
+   "stats_age_days": 29.996698359344844,
    "stats_stale": true
   },
   {
@@ -11698,13 +11726,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T22:10:52+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 29.996550178878284,
+   "stats_age_days": 29.996698359344844,
    "stats_stale": true
   },
   {
@@ -11715,13 +11743,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T16:46:43+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 29.996550178878284,
+   "stats_age_days": 29.996698359344844,
    "stats_stale": true
   },
   {
@@ -11732,13 +11760,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T22:19:32+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 29.996550178878284,
+   "stats_age_days": 29.996698359344844,
    "stats_stale": true
   },
   {
@@ -11749,13 +11777,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T21:10:39+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 29.996550178878284,
+   "stats_age_days": 29.996698359344844,
    "stats_stale": true
   },
   {
@@ -11766,13 +11794,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T13:24:59+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 29.996550178878284,
+   "stats_age_days": 29.996698359344844,
    "stats_stale": true
   },
   {
@@ -11783,13 +11811,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T21:36:00+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 29.996550178878284,
+   "stats_age_days": 29.996698359344844,
    "stats_stale": true
   },
   {
@@ -11800,13 +11828,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T22:39:57+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 29.996550178878284,
+   "stats_age_days": 29.996698359344844,
    "stats_stale": true
   },
   {
@@ -11816,14 +11844,14 @@
    "status": "active (user override, unproven)",
    "pnl_sol_30d": null,
    "win_rate": null,
-   "last_activity": "2026-12-08T22:59:57+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "last_activity": "2026-12-08T23:00:12+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 29.996550178878284,
+   "stats_age_days": 29.996698359344844,
    "stats_stale": true
   },
   {
@@ -11834,13 +11862,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T13:35:15+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 29.996550178878284,
+   "stats_age_days": 29.996698359344844,
    "stats_stale": true
   },
   {
@@ -11851,13 +11879,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T22:50:33+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 1,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 29.996550178878284,
+   "stats_age_days": 29.996698359344844,
    "stats_stale": true
   },
   {
@@ -11868,7 +11896,7 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-03T07:23:15+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
@@ -11885,13 +11913,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T22:33:28+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:40:00+01:00",
-   "stats_age_days": 29.97224462332273,
+   "stats_age_days": 29.97239280378929,
    "stats_stale": true
   },
   {
@@ -11902,13 +11930,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T07:55:23+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:40:00+01:00",
-   "stats_age_days": 29.97224462332273,
+   "stats_age_days": 29.97239280378929,
    "stats_stale": true
   },
   {
@@ -11919,13 +11947,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T07:22:14+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:40:00+01:00",
-   "stats_age_days": 29.97224462332273,
+   "stats_age_days": 29.97239280378929,
    "stats_stale": true
   },
   {
@@ -11936,13 +11964,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T18:27:30+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:40:00+01:00",
-   "stats_age_days": 29.97224462332273,
+   "stats_age_days": 29.97239280378929,
    "stats_stale": true
   },
   {
@@ -11953,13 +11981,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T19:36:11+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 29.947939067767173,
+   "stats_age_days": 29.948087248233733,
    "stats_stale": true
   },
   {
@@ -11970,13 +11998,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T21:43:42+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 29.947939067767173,
+   "stats_age_days": 29.948087248233733,
    "stats_stale": true
   },
   {
@@ -11986,14 +12014,14 @@
    "status": "active (user override, unproven)",
    "pnl_sol_30d": null,
    "win_rate": null,
-   "last_activity": "2026-12-08T22:59:57+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "last_activity": "2026-12-08T23:00:12+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 29.947939067767173,
+   "stats_age_days": 29.948087248233733,
    "stats_stale": true
   },
   {
@@ -12004,13 +12032,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T22:32:58+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 29.947939067767173,
+   "stats_age_days": 29.948087248233733,
    "stats_stale": true
   },
   {
@@ -12021,13 +12049,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T17:16:40+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 3,
    "copy_pnl_sol": -0.6550642585353933,
    "copy_wins": 1,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 29.947939067767173,
+   "stats_age_days": 29.948087248233733,
    "stats_stale": true
   },
   {
@@ -12038,13 +12066,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T22:57:52+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 1,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 29.947939067767173,
+   "stats_age_days": 29.948087248233733,
    "stats_stale": true
   },
   {
@@ -12055,13 +12083,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-06T21:18:04+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 29.947939067767173,
+   "stats_age_days": 29.948087248233733,
    "stats_stale": true
   },
   {
@@ -12072,13 +12100,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T22:32:54+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 11,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 29.947939067767173,
+   "stats_age_days": 29.948087248233733,
    "stats_stale": true
   },
   {
@@ -12089,13 +12117,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T07:46:38+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 29.947939067767173,
+   "stats_age_days": 29.948087248233733,
    "stats_stale": true
   },
   {
@@ -12105,14 +12133,14 @@
    "status": "active (user override, unproven)",
    "pnl_sol_30d": null,
    "win_rate": null,
-   "last_activity": "2026-12-08T22:59:57+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "last_activity": "2026-12-08T23:00:12+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 29.947939067767173,
+   "stats_age_days": 29.948087248233733,
    "stats_stale": true
   },
   {
@@ -12123,13 +12151,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T20:31:20+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 29.947939067767173,
+   "stats_age_days": 29.948087248233733,
    "stats_stale": true
   },
   {
@@ -12140,13 +12168,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-05T14:17:45+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 29.947939067767173,
+   "stats_age_days": 29.948087248233733,
    "stats_stale": true
   },
   {
@@ -12157,13 +12185,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T22:49:02+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 8,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 29.947939067767173,
+   "stats_age_days": 29.948087248233733,
    "stats_stale": true
   },
   {
@@ -12173,14 +12201,14 @@
    "status": "active (user override, unproven)",
    "pnl_sol_30d": null,
    "win_rate": null,
-   "last_activity": "2026-12-08T22:59:57+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "last_activity": "2026-12-08T23:00:12+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 29.947939067767173,
+   "stats_age_days": 29.948087248233733,
    "stats_stale": true
   },
   {
@@ -12191,13 +12219,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-07T17:27:54+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 29.947939067767173,
+   "stats_age_days": 29.948087248233733,
    "stats_stale": true
   },
   {
@@ -12208,13 +12236,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T22:51:39+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 5,
    "copies": 2,
    "copy_pnl_sol": 0.14741643502021962,
    "copy_wins": 1,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 29.947939067767173,
+   "stats_age_days": 29.948087248233733,
    "stats_stale": true
   },
   {
@@ -12225,13 +12253,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T22:48:10+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 29.947939067767173,
+   "stats_age_days": 29.948087248233733,
    "stats_stale": true
   },
   {
@@ -12242,13 +12270,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T22:59:47+01:00",
-   "checked_at": "2026-12-08T22:59:58+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 23.027800178878284,
+   "stats_age_days": 23.027948359344844,
    "stats_stale": true
   },
   {
@@ -12259,13 +12287,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T22:50:20+01:00",
-   "checked_at": "2026-12-08T22:59:59+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 23.027800178878284,
+   "stats_age_days": 23.027948359344844,
    "stats_stale": true
   },
   {
@@ -12276,13 +12304,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T22:39:33+01:00",
-   "checked_at": "2026-12-08T22:59:59+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 23.027800178878284,
+   "stats_age_days": 23.027948359344844,
    "stats_stale": true
   },
   {
@@ -12293,13 +12321,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T19:50:18+01:00",
-   "checked_at": "2026-12-08T22:59:59+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 23.027800178878284,
+   "stats_age_days": 23.027948359344844,
    "stats_stale": true
   },
   {
@@ -12310,13 +12338,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T22:47:28+01:00",
-   "checked_at": "2026-12-08T22:59:59+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 23.027800178878284,
+   "stats_age_days": 23.027948359344844,
    "stats_stale": true
   },
   {
@@ -12327,13 +12355,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T22:59:31+01:00",
-   "checked_at": "2026-12-08T22:59:59+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 3,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 23.027800178878284,
+   "stats_age_days": 23.027948359344844,
    "stats_stale": true
   },
   {
@@ -12344,13 +12372,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T18:47:19+01:00",
-   "checked_at": "2026-12-08T22:59:59+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 23.027800178878284,
+   "stats_age_days": 23.027948359344844,
    "stats_stale": true
   },
   {
@@ -12361,13 +12389,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T22:59:49+01:00",
-   "checked_at": "2026-12-08T22:59:59+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 1,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 23.027800178878284,
+   "stats_age_days": 23.027948359344844,
    "stats_stale": true
   },
   {
@@ -12378,13 +12406,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T22:49:28+01:00",
-   "checked_at": "2026-12-08T22:59:59+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 23.027800178878284,
+   "stats_age_days": 23.027948359344844,
    "stats_stale": true
   },
   {
@@ -12395,13 +12423,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T16:58:44+01:00",
-   "checked_at": "2026-12-08T22:59:59+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 23.027800178878284,
+   "stats_age_days": 23.027948359344844,
    "stats_stale": true
   },
   {
@@ -12412,13 +12440,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T22:59:48+01:00",
-   "checked_at": "2026-12-08T22:59:59+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 9,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 23.027800178878284,
+   "stats_age_days": 23.027948359344844,
    "stats_stale": true
   },
   {
@@ -12429,13 +12457,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T22:09:40+01:00",
-   "checked_at": "2026-12-08T22:59:59+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 23.027800178878284,
+   "stats_age_days": 23.027948359344844,
    "stats_stale": true
   },
   {
@@ -12446,13 +12474,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T19:04:22+01:00",
-   "checked_at": "2026-12-08T22:59:59+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 2,
    "copy_pnl_sol": -0.4262502267957922,
    "copy_wins": 1,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 23.027800178878284,
+   "stats_age_days": 23.027948359344844,
    "stats_stale": true
   },
   {
@@ -12463,13 +12491,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T22:59:35+01:00",
-   "checked_at": "2026-12-08T22:59:59+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 2,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 23.027800178878284,
+   "stats_age_days": 23.027948359344844,
    "stats_stale": true
   },
   {
@@ -12480,13 +12508,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T22:59:01+01:00",
-   "checked_at": "2026-12-08T22:59:59+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 12,
    "copies": 1,
    "copy_pnl_sol": -0.39156247437141256,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 23.027800178878284,
+   "stats_age_days": 23.027948359344844,
    "stats_stale": true
   },
   {
@@ -12497,13 +12525,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T22:59:37+01:00",
-   "checked_at": "2026-12-08T22:59:59+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 4,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 23.027800178878284,
+   "stats_age_days": 23.027948359344844,
    "stats_stale": true
   },
   {
@@ -12514,13 +12542,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-07T19:27:10+01:00",
-   "checked_at": "2026-12-08T22:59:59+01:00",
+   "checked_at": "2026-12-08T23:00:14+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 23.027800178878284,
+   "stats_age_days": 23.027948359344844,
    "stats_stale": true
   }
  ],
@@ -12902,15 +12930,6 @@
    "reason": "edge filter: entry MC $20K outside $50K-$100K window",
    "category": "edge filter",
    "why": "Tracked wallet buy: Dali"
-  },
-  {
-   "timestamp": "2026-12-08T22:12:33+01:00",
-   "symbol": "DF1fHF3f",
-   "mint": "DF1fHF3fM1ztfi1qv4GFxGSu75uF2kkA2dFkFQDmpump",
-   "market_cap": null,
-   "reason": "fresh quote unavailable",
-   "category": "no fresh quote",
-   "why": "Tracked wallet buy: Clown"
   }
  ],
  "pending": [
@@ -13204,14 +13223,17 @@
   }
  ],
  "health": {
-  "polls_sampled": 154,
+  "polls_sampled": 155,
   "polls_ok": 84,
-  "success_rate": 0.5454545454545454,
+  "success_rate": 0.5419354838709678,
   "rpc_ok": true,
   "wallets_due": 60,
   "wallets_skipped_by_tier": 0,
   "backlog_wallets": [
-   "Ozark"
+   "Fz7",
+   "Ozark",
+   "Ramset",
+   "Shawty"
   ],
   "dexscreener_ok": true,
   "bot_started_at": "2026-12-08T22:47:27+01:00",
@@ -13339,7 +13361,7 @@
    },
    {
     "rule": "All data sources healthy & consistent",
-    "value": "OK \u00b7 backlog blocks only signals from Ozark",
+    "value": "OK \u00b7 backlog blocks only signals from Fz7, Ozark, Ramset, Shawty",
     "ok": true
    }
   ],
