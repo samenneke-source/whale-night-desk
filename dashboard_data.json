@@ -1,28 +1,28 @@
 {
  "paper": true,
- "generated_at": "2026-12-09T01:39:16+01:00",
- "data_asof": "2026-12-09T01:39:09+01:00",
+ "generated_at": "2026-12-09T01:41:57+01:00",
+ "data_asof": "2026-12-09T01:39:37+01:00",
  "start_sol": 20.0,
- "cash_sol": 14.587279265577141,
- "equity_sol": 15.870499387216322,
- "multiplier": 0.7935249693608161,
- "total_pnl_sol": -4.129500612783678,
- "realized_pnl_sol": -3.791911927136512,
+ "cash_sol": 15.391461532134933,
+ "equity_sol": 15.960314145989596,
+ "multiplier": 0.7980157072994798,
+ "total_pnl_sol": -4.039685854010404,
+ "realized_pnl_sol": -4.608538467865069,
  "wins": 5,
- "losses": 11,
- "closed_trades": 16,
- "open_positions": 1,
- "win_rate": 0.3125,
+ "losses": 12,
+ "closed_trades": 17,
+ "open_positions": 0,
+ "win_rate": 0.29411764705882354,
  "last_poll": {
-  "timestamp": "2026-12-09T01:39:09+01:00",
+  "timestamp": "2026-12-09T01:39:37+01:00",
   "mode": "24/7",
-  "slot": 479197015,
+  "slot": 479197155,
   "wallets_polled": 60,
   "wallets_total": 60,
   "eligible_wallets": 56,
   "baseline_wallets": 0,
-  "parsed_transactions": 1,
-  "new_swap_events": 0,
+  "parsed_transactions": 8,
+  "new_swap_events": 1,
   "convergence_signals": 4,
   "backlog_wallets": [
    "Veloce"
@@ -31,24 +31,24 @@
   "wallet_errors": [],
   "wallets_due": 60,
   "wallets_skipped_by_tier": 0,
-  "sol_usd": 59.86,
-  "market_data_at": "2026-12-09T01:39:04+01:00",
+  "sol_usd": 59.94,
+  "market_data_at": "2026-12-09T01:39:36+01:00",
   "rpc_calls": {
    "getSlot": 1,
-   "http:solana-rpc.publicnode.com": 5,
+   "http:solana-rpc.publicnode.com": 12,
    "getSignaturesForAddress": 60,
-   "batch_http": 4,
-   "getTransaction": 1,
+   "batch_http": 11,
+   "getTransaction": 8,
    "DexScreener": 5,
-   "GeckoTerminal": 3
+   "GeckoTerminal": 1
   },
   "poll_interval_s": 15,
-  "prev_cycle_s": 4.9,
+  "prev_cycle_s": 9.8,
   "rpc_429s": 0,
   "self_bias": {
-   "at": "2026-12-09T01:39:04+01:00",
-   "watch": 128,
-   "prefilter_pass": 8,
+   "at": "2026-12-09T01:39:36+01:00",
+   "watch": 129,
+   "prefilter_pass": 6,
    "candles_checked": 6,
    "signals": 0,
    "entered": [],
@@ -60,13 +60,15 @@
     "extended 24h": 3,
     "pool older than 5 days": 3,
     "not a pump.fun / PumpSwap SOL pair": 2,
-    "vertical 5m": 1,
+    "vertical 5m": 2,
+    "vertical 1h": 1,
+    "dropped: no liquidity (dead/clone pool)": 1,
     "no fresh basing breakout": 6
    }
   },
   "position_monitor": "alive",
   "last_mark": {
-   "timestamp": "2026-12-09T01:39:08+01:00",
+   "timestamp": "2026-12-09T01:39:36+01:00",
    "ok": true,
    "positions": 1,
    "interval_target_s": 1.0,
@@ -74,81 +76,12 @@
    "sold": 0,
    "stale": 0,
    "hold_check": false,
-   "elapsed_fetch_s": 0.12,
+   "elapsed_fetch_s": 0.17,
    "source": "DexScreener public API",
    "target_s": 1.0
   }
  },
- "positions": [
-  {
-   "mint": "Agp5NRZeR3HVKq2zTfd2HWwMR7H8tJRwk4zet2Jmpump",
-   "symbol": "FomoPay",
-   "name": "FomoPay",
-   "session": "2026-12-08",
-   "opened_at": "2026-12-09T01:33:59+01:00",
-   "quantity": 3468976.834258526,
-   "initial_quantity": 3468976.834258526,
-   "entry_mc": 26959,
-   "current_mc": 24667,
-   "entry_price_sol": 4.499916513608282e-07,
-   "entry_price_usd": 2.695e-05,
-   "peak_price_sol": 4.499916513608282e-07,
-   "initial_cost_sol": 1.6208088072863491,
-   "remaining_cost_sol": 1.6208088072863491,
-   "realized_pnl_sol": 0,
-   "pair": "4Z7iSUZtydeJvMrbF6kFxFRoYAKKsLWtHxVZXWhHmRsT",
-   "dex": "pumpswap",
-   "buyer_groups": {},
-   "source": "self-bias",
-   "setup": {
-    "setup": "basing",
-    "trigger": 2.5632788235399635e-05,
-    "base_low": 1.7293441000853896e-05,
-    "base_range": 0.4822260204972491,
-    "stop_px": 1.703403938584109e-05,
-    "armed_ts": 1796775720.0,
-    "confirmed_ts": 1796776140.0,
-    "bars_ago": 1,
-    "close": 2.7752934412396032e-05
-   },
-   "why": "SELF-BIAS (no whale needed): basing breakout \u00b7 10-min base $1.7293441e-05-$2.5632788e-05 (range 48%), 1 close above the base high \u00b7 MC $27K, liquidity $10K, listed 0.4h ago \u00b7 5m +14%, 1h +9%, 24h +9% \u00b7 setup score 46 \u00b7 Narrative 85: has X+site, image, Early entry (<$500K), clean ticker, readable name, not a copycat \u00b7 RugCheck 1/100, insiders/bundlers 0.0% \u00b7 EXITS: stop -15% (base low, max -15%), sell 1/3 at +30% and +60%, rest at +100%, stop to entry after +30%, 24h max \u00b7 size 1.62 SOL (impact est 2.0%)",
-   "evidence": {
-    "vetting": {
-     "source": "rugcheck",
-     "rugcheck_score": 1,
-     "insider_pct": 0
-    },
-    "mint_check_ts": "2026-12-09T01:33:59+01:00",
-    "impact_proxy_pct": 2.019536622207555,
-    "curve": false,
-    "curve_impact": null
-   },
-   "mark_at": "2026-12-09T01:39:16+01:00",
-   "mark_stale": false,
-   "impact_slip": 0.020195366222075548,
-   "last_net_value_sol": 1.3730348804124546,
-   "whale_peak_bal": {},
-   "unrealized_pnl_sol": -0.24777392687389455,
-   "mode": "breakout",
-   "sb_stop": 0.15,
-   "sb_tk": 0,
-   "stop_mc": 22915.15,
-   "stop_price_sol": 3.8249290365670393e-07,
-   "stop_pct": 15.0,
-   "trail_pct": null,
-   "peak_mc": 26959.0,
-   "trail_active": false,
-   "tp_step_next": 1,
-   "remaining_pct": 100.0,
-   "tp_price_sol": 5.849891467690766e-07,
-   "tp_mc": 35046.7,
-   "last_price_usd": 2.466e-05,
-   "last_price_sol": 4.114800600700818e-07,
-   "unrealized_pnl_pct": -15.287054571768513,
-   "stack_pct": 8.104044036431745,
-   "triggered_by": []
-  }
- ],
+ "positions": [],
  "closed": [
   {
    "mint": "Hf7ahv1PbgxZBkg6p4cSGWxb19zBF2tnFSokUKFzpump",
@@ -1739,11 +1672,101 @@
    "closed_at": "2026-12-09T01:33:35+01:00",
    "exit_mc": 42644,
    "close_reason": "scalp trail"
+  },
+  {
+   "mint": "Agp5NRZeR3HVKq2zTfd2HWwMR7H8tJRwk4zet2Jmpump",
+   "symbol": "FomoPay",
+   "name": "FomoPay",
+   "session": "2026-12-08",
+   "opened_at": "2026-12-09T01:33:59+01:00",
+   "quantity": 0.0,
+   "initial_quantity": 3468976.834258526,
+   "entry_mc": 26959,
+   "current_mc": 14903,
+   "entry_price_sol": 4.499916513608282e-07,
+   "entry_price_usd": 2.695e-05,
+   "peak_price_sol": 4.499916513608282e-07,
+   "initial_cost_sol": 1.6208088072863491,
+   "remaining_cost_sol": 0.0,
+   "realized_pnl_sol": -0.8166265407285567,
+   "pair": "4Z7iSUZtydeJvMrbF6kFxFRoYAKKsLWtHxVZXWhHmRsT",
+   "dex": "pumpswap",
+   "buyer_groups": {},
+   "source": "self-bias",
+   "setup": {
+    "setup": "basing",
+    "trigger": 2.5632788235399635e-05,
+    "base_low": 1.7293441000853896e-05,
+    "base_range": 0.4822260204972491,
+    "stop_px": 1.703403938584109e-05,
+    "armed_ts": 1796775720.0,
+    "confirmed_ts": 1796776140.0,
+    "bars_ago": 1,
+    "close": 2.7752934412396032e-05
+   },
+   "why": "SELF-BIAS (no whale needed): basing breakout \u00b7 10-min base $1.7293441e-05-$2.5632788e-05 (range 48%), 1 close above the base high \u00b7 MC $27K, liquidity $10K, listed 0.4h ago \u00b7 5m +14%, 1h +9%, 24h +9% \u00b7 setup score 46 \u00b7 Narrative 85: has X+site, image, Early entry (<$500K), clean ticker, readable name, not a copycat \u00b7 RugCheck 1/100, insiders/bundlers 0.0% \u00b7 EXITS: stop -15% (base low, max -15%), sell 1/3 at +30% and +60%, rest at +100%, stop to entry after +30%, 24h max \u00b7 size 1.62 SOL (impact est 2.0%)",
+   "evidence": {
+    "vetting": {
+     "source": "rugcheck",
+     "rugcheck_score": 1,
+     "insider_pct": 0
+    },
+    "mint_check_ts": "2026-12-09T01:33:59+01:00",
+    "impact_proxy_pct": 2.019536622207555,
+    "curve": false,
+    "curve_impact": null
+   },
+   "mark_at": "2026-12-09T01:41:56+01:00",
+   "mark_stale": false,
+   "impact_slip": 0.020195366222075548,
+   "last_net_value_sol": 0.8290541923276211,
+   "whale_peak_bal": {},
+   "unrealized_pnl_sol": -0.791754614958728,
+   "mode": "breakout",
+   "sb_stop": 0.15,
+   "sb_tk": 0,
+   "stop_mc": 22915.15,
+   "stop_price_sol": 3.8249290365670393e-07,
+   "stop_pct": 15.0,
+   "trail_pct": null,
+   "peak_mc": 26959.0,
+   "trail_active": false,
+   "tp_step_next": 1,
+   "remaining_pct": 100.0,
+   "tp_price_sol": 5.849891467690766e-07,
+   "tp_mc": 35046.7,
+   "last_price_usd": 1.49e-05,
+   "last_price_sol": 2.484575621143905e-07,
+   "closed_at": "2026-12-09T01:41:56+01:00",
+   "exit_mc": 14903,
+   "close_reason": "breakout stop -15%",
+   "exits": [
+    {
+     "timestamp": "2026-12-09T01:41:56+01:00",
+     "paper": true,
+     "action": "SELL",
+     "reason": "breakout stop -15%",
+     "mint": "Agp5NRZeR3HVKq2zTfd2HWwMR7H8tJRwk4zet2Jmpump",
+     "market_cap": 14903,
+     "amount_sol": 0.8041822665577925,
+     "pnl_sol": -0.8166265407285567,
+     "quantity": 3468976.834258526,
+     "partial": false,
+     "market_data_at": "2026-12-09T01:41:56+01:00",
+     "assumptions": {
+      "slippage": 0.015,
+      "curve_fee": 0,
+      "amm_fee_estimate": 0.003,
+      "stop_extra": 0.03,
+      "network_fee_sol_estimate": 1e-05
+     }
+    }
+   ]
   }
  ],
  "equity": [
   {
-   "timestamp": "2026-12-06T23:17:03+01:00",
+   "timestamp": "2026-12-06T23:17:34+01:00",
    "equity_sol": 18.085686310175593,
    "stale": false
   },
@@ -2269,16 +2292,6 @@
   },
   {
    "timestamp": "2026-12-08T01:29:52+01:00",
-   "equity_sol": 18.32197321939494,
-   "stale": false
-  },
-  {
-   "timestamp": "2026-12-08T01:39:07+01:00",
-   "equity_sol": 18.32197321939494,
-   "stale": false
-  },
-  {
-   "timestamp": "2026-12-08T01:39:52+01:00",
    "equity_sol": 18.32197321939494,
    "stale": false
   },
@@ -5033,43 +5046,8 @@
    "stale": false
   },
   {
-   "timestamp": "2026-12-08T23:39:51+01:00",
-   "equity_sol": 17.46421992204324,
-   "stale": false
-  },
-  {
    "timestamp": "2026-12-08T23:39:58+01:00",
    "equity_sol": 17.512008402560635,
-   "stale": false
-  },
-  {
-   "timestamp": "2026-12-08T23:40:13+01:00",
-   "equity_sol": 17.512008402560635,
-   "stale": false
-  },
-  {
-   "timestamp": "2026-12-08T23:40:30+01:00",
-   "equity_sol": 17.47323603030997,
-   "stale": false
-  },
-  {
-   "timestamp": "2026-12-08T23:40:44+01:00",
-   "equity_sol": 17.47323603030997,
-   "stale": false
-  },
-  {
-   "timestamp": "2026-12-08T23:40:59+01:00",
-   "equity_sol": 17.48921402473591,
-   "stale": false
-  },
-  {
-   "timestamp": "2026-12-08T23:41:14+01:00",
-   "equity_sol": 17.48921402473591,
-   "stale": false
-  },
-  {
-   "timestamp": "2026-12-08T23:41:29+01:00",
-   "equity_sol": 17.497048553483232,
    "stale": false
   },
   {
@@ -6491,9 +6469,164 @@
    "timestamp": "2026-12-09T01:39:09+01:00",
    "equity_sol": 15.870499387216322,
    "stale": false
+  },
+  {
+   "timestamp": "2026-12-09T01:39:27+01:00",
+   "equity_sol": 15.960314145989596,
+   "stale": false
+  },
+  {
+   "timestamp": "2026-12-09T01:39:37+01:00",
+   "equity_sol": 15.960314145989596,
+   "stale": false
   }
  ],
  "decisions": [
+  {
+   "timestamp": "2026-12-09T01:41:56+01:00",
+   "paper": true,
+   "action": "SELL",
+   "reason": "breakout stop -15%",
+   "mint": "Agp5NRZeR3HVKq2zTfd2HWwMR7H8tJRwk4zet2Jmpump",
+   "market_cap": 14903,
+   "amount_sol": 0.8041822665577925,
+   "pnl_sol": -0.8166265407285567,
+   "quantity": 3468976.834258526,
+   "partial": false,
+   "market_data_at": "2026-12-09T01:41:56+01:00",
+   "assumptions": {
+    "slippage": 0.015,
+    "curve_fee": 0,
+    "amm_fee_estimate": 0.003,
+    "stop_extra": 0.03,
+    "network_fee_sol_estimate": 1e-05
+   }
+  },
+  {
+   "timestamp": "2026-12-09T01:39:37+01:00",
+   "paper": true,
+   "action": "POLL",
+   "reason": "60/60 wallets checked; 1 new swaps; 4 convergence signals",
+   "mode": "24/7",
+   "slot": 479197155,
+   "wallets_polled": 60,
+   "wallets_total": 60,
+   "eligible_wallets": 56,
+   "baseline_wallets": 0,
+   "parsed_transactions": 8,
+   "new_swap_events": 1,
+   "convergence_signals": 4,
+   "backlog_wallets": [
+    "Veloce"
+   ],
+   "errors": [],
+   "wallet_errors": [],
+   "wallets_due": 60,
+   "wallets_skipped_by_tier": 0,
+   "sol_usd": 59.94,
+   "market_data_at": "2026-12-09T01:39:36+01:00",
+   "rpc_calls": {
+    "getSlot": 1,
+    "http:solana-rpc.publicnode.com": 12,
+    "getSignaturesForAddress": 60,
+    "batch_http": 11,
+    "getTransaction": 8,
+    "DexScreener": 5,
+    "GeckoTerminal": 1
+   },
+   "poll_interval_s": 15,
+   "prev_cycle_s": 9.8,
+   "rpc_429s": 0,
+   "self_bias": {
+    "at": "2026-12-09T01:39:36+01:00",
+    "watch": 129,
+    "prefilter_pass": 6,
+    "candles_checked": 6,
+    "signals": 0,
+    "entered": [],
+    "rejected": [],
+    "skips": {
+     "MC outside window": 92,
+     "liquidity floor": 2,
+     "no X or Telegram": 5,
+     "extended 24h": 3,
+     "pool older than 5 days": 3,
+     "not a pump.fun / PumpSwap SOL pair": 2,
+     "vertical 5m": 2,
+     "vertical 1h": 1,
+     "dropped: no liquidity (dead/clone pool)": 1,
+     "no fresh basing breakout": 6
+    }
+   }
+  },
+  {
+   "timestamp": "2026-12-09T01:39:36+01:00",
+   "paper": true,
+   "action": "REJECT",
+   "reason": "edge filter: entry MC $6K outside $10K-$100K window",
+   "mint": "5XWB8TYHrnND68srdvpJMbg2uPYDFAY9yX4NmD7hpump",
+   "market_cap": 5748.28,
+   "why": "Tracked wallet buy: King"
+  },
+  {
+   "timestamp": "2026-12-09T01:39:27+01:00",
+   "paper": true,
+   "action": "POLL",
+   "reason": "60/60 wallets checked; 0 new swaps; 3 convergence signals",
+   "mode": "24/7",
+   "slot": 479197086,
+   "wallets_polled": 60,
+   "wallets_total": 60,
+   "eligible_wallets": 56,
+   "baseline_wallets": 0,
+   "parsed_transactions": 3,
+   "new_swap_events": 0,
+   "convergence_signals": 3,
+   "backlog_wallets": [
+    "Fz7",
+    "Ramset",
+    "Shawty",
+    "Veloce"
+   ],
+   "errors": [],
+   "wallet_errors": [],
+   "wallets_due": 60,
+   "wallets_skipped_by_tier": 0,
+   "sol_usd": 59.94,
+   "market_data_at": "2026-12-09T01:39:20+01:00",
+   "rpc_calls": {
+    "getSlot": 1,
+    "http:solana-rpc.publicnode.com": 7,
+    "getSignaturesForAddress": 60,
+    "batch_http": 6,
+    "getTransaction": 3,
+    "DexScreener": 5,
+    "GeckoTerminal": 4
+   },
+   "poll_interval_s": 15,
+   "prev_cycle_s": 6.7,
+   "rpc_429s": 0,
+   "self_bias": {
+    "at": "2026-12-09T01:39:20+01:00",
+    "watch": 128,
+    "prefilter_pass": 6,
+    "candles_checked": 6,
+    "signals": 0,
+    "entered": [],
+    "rejected": [],
+    "skips": {
+     "MC outside window": 92,
+     "liquidity floor": 2,
+     "no X or Telegram": 5,
+     "extended 24h": 3,
+     "pool older than 5 days": 3,
+     "not a pump.fun / PumpSwap SOL pair": 2,
+     "vertical 5m": 2,
+     "vertical 1h": 1,
+     "no fresh basing breakout": 6
+    }
+   }
+  },
   {
    "timestamp": "2026-12-09T01:39:09+01:00",
    "paper": true,
@@ -9384,185 +9517,6 @@
      "scan time budget": 1
     }
    }
-  },
-  {
-   "timestamp": "2026-12-09T01:07:17+01:00",
-   "paper": true,
-   "action": "POLL",
-   "reason": "60/60 wallets checked; 3 new swaps; 5 convergence signals",
-   "mode": "24/7",
-   "slot": 479188088,
-   "wallets_polled": 60,
-   "wallets_total": 60,
-   "eligible_wallets": 56,
-   "baseline_wallets": 0,
-   "parsed_transactions": 4,
-   "new_swap_events": 3,
-   "convergence_signals": 5,
-   "backlog_wallets": [
-    "Ozark"
-   ],
-   "errors": [],
-   "wallet_errors": [],
-   "wallets_due": 60,
-   "wallets_skipped_by_tier": 0,
-   "sol_usd": 59.68,
-   "market_data_at": "2026-12-09T01:07:16+01:00",
-   "rpc_calls": {
-    "getSlot": 1,
-    "http:solana-rpc.publicnode.com": 7,
-    "getSignaturesForAddress": 60,
-    "batch_http": 6,
-    "getTransaction": 4,
-    "http:api.mainnet-beta.solana.com": 1,
-    "DexScreener": 6
-   },
-   "poll_interval_s": 15,
-   "prev_cycle_s": 5.5,
-   "rpc_429s": 0,
-   "self_bias": {
-    "at": "2026-12-09T01:07:16+01:00",
-    "watch": 122,
-    "prefilter_pass": 6,
-    "candles_checked": 6,
-    "signals": 0,
-    "entered": [],
-    "rejected": [],
-    "skips": {
-     "MC outside window": 88,
-     "liquidity floor": 3,
-     "no X or Telegram": 5,
-     "extended 24h": 2,
-     "pool older than 5 days": 3,
-     "not a pump.fun / PumpSwap SOL pair": 2,
-     "vertical 1h": 1,
-     "vertical 5m": 2,
-     "no fresh basing breakout": 6
-    }
-   }
-  },
-  {
-   "timestamp": "2026-12-09T01:07:03+01:00",
-   "paper": true,
-   "action": "POLL",
-   "reason": "60/60 wallets checked; 1 new swaps; 6 convergence signals",
-   "mode": "24/7",
-   "slot": 479188017,
-   "wallets_polled": 60,
-   "wallets_total": 60,
-   "eligible_wallets": 56,
-   "baseline_wallets": 0,
-   "parsed_transactions": 3,
-   "new_swap_events": 1,
-   "convergence_signals": 6,
-   "backlog_wallets": [
-    "Ozark"
-   ],
-   "errors": [],
-   "wallet_errors": [],
-   "wallets_due": 60,
-   "wallets_skipped_by_tier": 0,
-   "sol_usd": 59.73,
-   "market_data_at": "2026-12-09T01:07:01+01:00",
-   "rpc_calls": {
-    "getSlot": 1,
-    "http:solana-rpc.publicnode.com": 6,
-    "getSignaturesForAddress": 60,
-    "batch_http": 5,
-    "getTransaction": 3,
-    "http:api.mainnet-beta.solana.com": 1,
-    "DexScreener": 5,
-    "GeckoTerminal": 2,
-    "RugCheck": 1
-   },
-   "poll_interval_s": 15,
-   "prev_cycle_s": 4.2,
-   "rpc_429s": 0,
-   "self_bias": {
-    "at": "2026-12-09T01:07:01+01:00",
-    "watch": 121,
-    "prefilter_pass": 7,
-    "candles_checked": 6,
-    "signals": 0,
-    "entered": [],
-    "rejected": [],
-    "skips": {
-     "MC outside window": 87,
-     "liquidity floor": 3,
-     "no X or Telegram": 5,
-     "extended 24h": 2,
-     "pool older than 5 days": 3,
-     "not a pump.fun / PumpSwap SOL pair": 2,
-     "vertical 1h": 1,
-     "vertical 5m": 1,
-     "no fresh basing breakout": 6
-    }
-   }
-  },
-  {
-   "timestamp": "2026-12-09T01:07:02+01:00",
-   "paper": true,
-   "action": "REJECT",
-   "reason": "narrative: no X or Telegram social listed (score 50)",
-   "mint": "Gr2ainH52XSqqxRAWewr5CHfF9FpYeDo1U1mRm7hXju2",
-   "market_cap": 10003.27,
-   "why": "Tracked wallet buy: Shawty"
-  },
-  {
-   "timestamp": "2026-12-09T01:06:47+01:00",
-   "paper": true,
-   "action": "POLL",
-   "reason": "60/60 wallets checked; 1 new swaps; 5 convergence signals",
-   "mode": "24/7",
-   "slot": 479187947,
-   "wallets_polled": 60,
-   "wallets_total": 60,
-   "eligible_wallets": 56,
-   "baseline_wallets": 0,
-   "parsed_transactions": 2,
-   "new_swap_events": 1,
-   "convergence_signals": 5,
-   "backlog_wallets": [
-    "Ozark"
-   ],
-   "errors": [],
-   "wallet_errors": [],
-   "wallets_due": 60,
-   "wallets_skipped_by_tier": 0,
-   "sol_usd": 59.72,
-   "market_data_at": "2026-12-09T01:06:45+01:00",
-   "rpc_calls": {
-    "getSlot": 1,
-    "http:solana-rpc.publicnode.com": 6,
-    "getSignaturesForAddress": 60,
-    "batch_http": 5,
-    "getTransaction": 2,
-    "DexScreener": 5,
-    "GeckoTerminal": 2
-   },
-   "poll_interval_s": 15,
-   "prev_cycle_s": 13.5,
-   "rpc_429s": 0,
-   "self_bias": {
-    "at": "2026-12-09T01:06:45+01:00",
-    "watch": 121,
-    "prefilter_pass": 7,
-    "candles_checked": 6,
-    "signals": 0,
-    "entered": [],
-    "rejected": [],
-    "skips": {
-     "MC outside window": 87,
-     "liquidity floor": 3,
-     "no X or Telegram": 5,
-     "extended 24h": 2,
-     "pool older than 5 days": 3,
-     "not a pump.fun / PumpSwap SOL pair": 2,
-     "vertical 1h": 1,
-     "vertical 5m": 1,
-     "no fresh basing breakout": 6
-    }
-   }
   }
  ],
  "wallets": [
@@ -12301,71 +12255,102 @@
      "pnl_sol": 0.30720727757635036
     }
    ]
+  },
+  {
+   "id": "Agp5NRZeR3HVKq2zTfd2HWwMR7H8tJRwk4zet2Jmpump|2026-12-09T01:33:59+01:00",
+   "symbol": "FomoPay",
+   "name": "FomoPay",
+   "mint": "Agp5NRZeR3HVKq2zTfd2HWwMR7H8tJRwk4zet2Jmpump",
+   "opened_at": "2026-12-09T01:33:59+01:00",
+   "closed_at": "2026-12-09T01:41:56+01:00",
+   "hold_s": 477.0,
+   "entry_mc": 26959,
+   "exit_mc": 14903,
+   "entry_price_sol": 4.499916513608282e-07,
+   "entry_price_usd": 2.695e-05,
+   "pair": "4Z7iSUZtydeJvMrbF6kFxFRoYAKKsLWtHxVZXWhHmRsT",
+   "dex": "pumpswap",
+   "cost_sol": 1.6208088072863491,
+   "pnl_sol": -0.8166265407285567,
+   "pnl_pct": -50.38389087333499,
+   "exit_reason": "breakout stop -15%",
+   "exit_category": "breakout stop",
+   "triggered_by": [],
+   "why": "SELF-BIAS (no whale needed): basing breakout \u00b7 10-min base $1.7293441e-05-$2.5632788e-05 (range 48%), 1 close above the base high \u00b7 MC $27K, liquidity $10K, listed 0.4h ago \u00b7 5m +14%, 1h +9%, 24h +9% \u00b7 setup score 46 \u00b7 Narrative 85: has X+site, image, Early entry (<$500K), clean ticker, readable name, not a copycat \u00b7 RugCheck 1/100, insiders/bundlers 0.0% \u00b7 EXITS: stop -15% (base low, max -15%), sell 1/3 at +30% and +60%, rest at +100%, stop to entry after +30%, 24h max \u00b7 size 1.62 SOL (impact est 2.0%)",
+   "session": "2026-12-08",
+   "initials_out": false,
+   "mode": "breakout",
+   "source": "self-bias",
+   "stop_price_sol": 3.8249290365670393e-07,
+   "stop_mc": 22915.15,
+   "peak_price_sol": 4.499916513608282e-07,
+   "trail_active": false,
+   "partials": []
   }
  ],
  "stats": {
   "tonight": {
-   "trades": 9,
-   "realized_pnl_sol": -2.1138851465314534,
+   "trades": 10,
+   "realized_pnl_sol": -2.9305116872600103,
    "wins": 3,
-   "losses": 6,
-   "win_rate": 0.3333333333333333,
-   "profit_factor": 0.20471250121530668,
+   "losses": 7,
+   "win_rate": 0.3,
+   "profit_factor": 0.15659999306180364,
    "avg_win_sol": 0.18137621773661397,
-   "avg_loss_sol": -0.4430022999568826,
+   "avg_loss_sol": -0.4963771914956932,
    "best": {
     "symbol": "Shitcoin",
     "pnl_sol": 0.30277458675123237
    },
    "worst": {
-    "symbol": "401K9",
-    "pnl_sol": -0.5855888484177318
+    "symbol": "FomoPay",
+    "pnl_sol": -0.8166265407285567
    },
-   "max_drawdown_sol": 2.658013799741296,
-   "streak": 1,
-   "unrealized_pnl_sol": -0.24777392687389455
+   "max_drawdown_sol": 3.2487800680881396,
+   "streak": -1,
+   "unrealized_pnl_sol": 0
   },
   "7d": {
-   "trades": 16,
-   "realized_pnl_sol": -3.791911927136512,
+   "trades": 17,
+   "realized_pnl_sol": -4.608538467865069,
    "wins": 5,
-   "losses": 11,
-   "win_rate": 0.3125,
-   "profit_factor": 0.20617399260342378,
+   "losses": 12,
+   "win_rate": 0.29411764705882354,
+   "profit_factor": 0.17607285089244143,
    "avg_win_sol": 0.19696850804428548,
-   "avg_loss_sol": -0.43425040612344906,
+   "avg_loss_sol": -0.46611508400720797,
    "best": {
     "symbol": "Shitcoin",
     "pnl_sol": 0.30277458675123237
    },
    "worst": {
-    "symbol": "COTUS",
-    "pnl_sol": -0.6804688737594762
+    "symbol": "FomoPay",
+    "pnl_sol": -0.8166265407285567
    },
-   "max_drawdown_sol": 4.017772199518225,
-   "streak": 1,
-   "unrealized_pnl_sol": -0.24777392687389455
+   "max_drawdown_sol": 4.608538467865069,
+   "streak": -1,
+   "unrealized_pnl_sol": 0
   },
   "all": {
-   "trades": 16,
-   "realized_pnl_sol": -3.791911927136512,
+   "trades": 17,
+   "realized_pnl_sol": -4.608538467865069,
    "wins": 5,
-   "losses": 11,
-   "win_rate": 0.3125,
-   "profit_factor": 0.20617399260342378,
+   "losses": 12,
+   "win_rate": 0.29411764705882354,
+   "profit_factor": 0.17607285089244143,
    "avg_win_sol": 0.19696850804428548,
-   "avg_loss_sol": -0.43425040612344906,
+   "avg_loss_sol": -0.46611508400720797,
    "best": {
     "symbol": "Shitcoin",
     "pnl_sol": 0.30277458675123237
    },
    "worst": {
-    "symbol": "COTUS",
-    "pnl_sol": -0.6804688737594762
+    "symbol": "FomoPay",
+    "pnl_sol": -0.8166265407285567
    },
-   "max_drawdown_sol": 4.017772199518225,
-   "streak": 1,
-   "unrealized_pnl_sol": -0.24777392687389455
+   "max_drawdown_sol": 4.608538467865069,
+   "streak": -1,
+   "unrealized_pnl_sol": 0
   }
  },
  "whales": [
@@ -12376,14 +12361,14 @@
    "status": "historical seed expired",
    "pnl_sol_30d": 3224.2,
    "win_rate": 0.7420066152149944,
-   "last_activity": "2026-12-09T01:37:52+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "last_activity": "2026-12-09T01:39:13+01:00",
+   "checked_at": "2026-12-09T01:39:34+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-10-25T22:20:00+01:00",
-   "stats_age_days": 44.13839053032575,
+   "stats_age_days": 44.14024718733573,
    "stats_stale": true
   },
   {
@@ -12394,13 +12379,13 @@
    "pnl_sol_30d": 642.9,
    "win_rate": 0.5220338983050847,
    "last_activity": "2026-12-08T03:29:50+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:34+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-10-25T22:20:00+01:00",
-   "stats_age_days": 44.13839053032575,
+   "stats_age_days": 44.14024718733573,
    "stats_stale": true
   },
   {
@@ -12411,13 +12396,13 @@
    "pnl_sol_30d": 554.9,
    "win_rate": 0.5729166666666666,
    "last_activity": "2026-12-08T21:25:41+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:34+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-10-25T22:20:00+01:00",
-   "stats_age_days": 44.13839053032575,
+   "stats_age_days": 44.14024718733573,
    "stats_stale": true
   },
   {
@@ -12428,13 +12413,13 @@
    "pnl_sol_30d": 229.6,
    "win_rate": 0.6237623762376238,
    "last_activity": "2026-12-09T00:16:32+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:34+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-10-25T22:20:00+01:00",
-   "stats_age_days": 44.13839053032575,
+   "stats_age_days": 44.14024718733573,
    "stats_stale": true
   },
   {
@@ -12445,13 +12430,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-09T00:21:15+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:34+01:00",
    "signalled_buys": 0,
    "copies": 1,
    "copy_pnl_sol": -0.6804688737594762,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 30.107140530325747,
+   "stats_age_days": 30.108997187335735,
    "stats_stale": true
   },
   {
@@ -12461,14 +12446,14 @@
    "status": "active (user override, unproven)",
    "pnl_sol_30d": null,
    "win_rate": null,
-   "last_activity": "2026-12-09T01:30:42+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "last_activity": "2026-12-09T01:39:22+01:00",
+   "checked_at": "2026-12-09T01:39:34+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 30.107140530325747,
+   "stats_age_days": 30.108997187335735,
    "stats_stale": true
   },
   {
@@ -12478,14 +12463,14 @@
    "status": "active (user override, unproven)",
    "pnl_sol_30d": null,
    "win_rate": null,
-   "last_activity": "2026-12-09T01:35:24+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "last_activity": "2026-12-09T01:39:22+01:00",
+   "checked_at": "2026-12-09T01:39:34+01:00",
    "signalled_buys": 2,
    "copies": 1,
    "copy_pnl_sol": 0.015493794076896494,
    "copy_wins": 1,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 30.107140530325747,
+   "stats_age_days": 30.108997187335735,
    "stats_stale": true
   },
   {
@@ -12496,13 +12481,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-09T01:22:14+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
-   "signalled_buys": 11,
+   "checked_at": "2026-12-09T01:39:34+01:00",
+   "signalled_buys": 10,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 30.107140530325747,
+   "stats_age_days": 30.108997187335735,
    "stats_stale": true
   },
   {
@@ -12513,13 +12498,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T11:35:37+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:34+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 30.107140530325747,
+   "stats_age_days": 30.108997187335735,
    "stats_stale": true
   },
   {
@@ -12530,13 +12515,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-09T00:28:30+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:34+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 30.107140530325747,
+   "stats_age_days": 30.108997187335735,
    "stats_stale": true
   },
   {
@@ -12547,13 +12532,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-09T00:36:29+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:34+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 30.107140530325747,
+   "stats_age_days": 30.108997187335735,
    "stats_stale": true
   },
   {
@@ -12563,14 +12548,14 @@
    "status": "active (user override, unproven)",
    "pnl_sol_30d": null,
    "win_rate": null,
-   "last_activity": "2026-12-09T01:08:13+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "last_activity": "2026-12-09T01:39:31+01:00",
+   "checked_at": "2026-12-09T01:39:34+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 30.107140530325747,
+   "stats_age_days": 30.108997187335735,
    "stats_stale": true
   },
   {
@@ -12581,13 +12566,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-09T00:16:57+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:34+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 30.107140530325747,
+   "stats_age_days": 30.108997187335735,
    "stats_stale": true
   },
   {
@@ -12597,14 +12582,14 @@
    "status": "active (user override, unproven)",
    "pnl_sol_30d": null,
    "win_rate": null,
-   "last_activity": "2026-12-09T01:39:02+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "last_activity": "2026-12-09T01:39:32+01:00",
+   "checked_at": "2026-12-09T01:39:34+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 30.107140530325747,
+   "stats_age_days": 30.108997187335735,
    "stats_stale": true
   },
   {
@@ -12615,13 +12600,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T21:10:39+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:34+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 30.107140530325747,
+   "stats_age_days": 30.108997187335735,
    "stats_stale": true
   },
   {
@@ -12632,13 +12617,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T13:24:59+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:34+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 30.107140530325747,
+   "stats_age_days": 30.108997187335735,
    "stats_stale": true
   },
   {
@@ -12649,13 +12634,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-09T01:09:25+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
-   "signalled_buys": 1,
+   "checked_at": "2026-12-09T01:39:34+01:00",
+   "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 30.107140530325747,
+   "stats_age_days": 30.108997187335735,
    "stats_stale": true
   },
   {
@@ -12666,13 +12651,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T22:39:57+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:34+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 30.107140530325747,
+   "stats_age_days": 30.108997187335735,
    "stats_stale": true
   },
   {
@@ -12682,14 +12667,14 @@
    "status": "active (user override, unproven)",
    "pnl_sol_30d": null,
    "win_rate": null,
-   "last_activity": "2026-12-09T01:39:02+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
-   "signalled_buys": 1,
+   "last_activity": "2026-12-09T01:39:16+01:00",
+   "checked_at": "2026-12-09T01:39:34+01:00",
+   "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 30.107140530325747,
+   "stats_age_days": 30.108997187335735,
    "stats_stale": true
   },
   {
@@ -12700,13 +12685,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T13:35:15+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:34+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 30.107140530325747,
+   "stats_age_days": 30.108997187335735,
    "stats_stale": true
   },
   {
@@ -12717,13 +12702,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T22:50:33+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:34+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 30.107140530325747,
+   "stats_age_days": 30.108997187335735,
    "stats_stale": true
   },
   {
@@ -12734,7 +12719,7 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-03T07:23:15+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:34+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
@@ -12751,13 +12736,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-09T01:26:43+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:34+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:40:00+01:00",
-   "stats_age_days": 30.082834974770194,
+   "stats_age_days": 30.084691631780178,
    "stats_stale": true
   },
   {
@@ -12768,13 +12753,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-09T00:14:06+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:34+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:40:00+01:00",
-   "stats_age_days": 30.082834974770194,
+   "stats_age_days": 30.084691631780178,
    "stats_stale": true
   },
   {
@@ -12784,14 +12769,14 @@
    "status": "active (user override, unproven)",
    "pnl_sol_30d": null,
    "win_rate": null,
-   "last_activity": "2026-12-09T00:29:22+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "last_activity": "2026-12-09T01:39:19+01:00",
+   "checked_at": "2026-12-09T01:39:34+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:40:00+01:00",
-   "stats_age_days": 30.082834974770194,
+   "stats_age_days": 30.084691631780178,
    "stats_stale": true
   },
   {
@@ -12802,13 +12787,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-09T00:01:05+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:35+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:40:00+01:00",
-   "stats_age_days": 30.082834974770194,
+   "stats_age_days": 30.084691631780178,
    "stats_stale": true
   },
   {
@@ -12819,13 +12804,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-09T01:37:25+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:35+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 30.058529419214636,
+   "stats_age_days": 30.060386076224624,
    "stats_stale": true
   },
   {
@@ -12836,13 +12821,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T21:43:42+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:35+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 30.058529419214636,
+   "stats_age_days": 30.060386076224624,
    "stats_stale": true
   },
   {
@@ -12852,14 +12837,14 @@
    "status": "active (user override, unproven)",
    "pnl_sol_30d": null,
    "win_rate": null,
-   "last_activity": "2026-12-09T01:39:03+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "last_activity": "2026-12-09T01:39:17+01:00",
+   "checked_at": "2026-12-09T01:39:35+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 30.058529419214636,
+   "stats_age_days": 30.060386076224624,
    "stats_stale": true
   },
   {
@@ -12870,13 +12855,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-09T01:04:03+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:35+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 30.058529419214636,
+   "stats_age_days": 30.060386076224624,
    "stats_stale": true
   },
   {
@@ -12887,13 +12872,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T17:16:40+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:35+01:00",
    "signalled_buys": 0,
    "copies": 3,
    "copy_pnl_sol": -0.6550642585353933,
    "copy_wins": 1,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 30.058529419214636,
+   "stats_age_days": 30.060386076224624,
    "stats_stale": true
   },
   {
@@ -12904,13 +12889,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-09T01:37:19+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
-   "signalled_buys": 24,
+   "checked_at": "2026-12-09T01:39:35+01:00",
+   "signalled_buys": 23,
    "copies": 1,
    "copy_pnl_sol": 0.22586027238171308,
    "copy_wins": 1,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 30.058529419214636,
+   "stats_age_days": 30.060386076224624,
    "stats_stale": true
   },
   {
@@ -12920,14 +12905,14 @@
    "status": "active (user override, unproven)",
    "pnl_sol_30d": null,
    "win_rate": null,
-   "last_activity": "2026-12-06T21:18:04+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "last_activity": "2026-12-09T01:39:15+01:00",
+   "checked_at": "2026-12-09T01:39:35+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 30.058529419214636,
+   "stats_age_days": 30.060386076224624,
    "stats_stale": true
   },
   {
@@ -12938,13 +12923,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-09T01:24:53+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:35+01:00",
    "signalled_buys": 5,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 30.058529419214636,
+   "stats_age_days": 30.060386076224624,
    "stats_stale": true
   },
   {
@@ -12955,13 +12940,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T07:46:38+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:35+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 30.058529419214636,
+   "stats_age_days": 30.060386076224624,
    "stats_stale": true
   },
   {
@@ -12971,14 +12956,14 @@
    "status": "active (user override, unproven)",
    "pnl_sol_30d": null,
    "win_rate": null,
-   "last_activity": "2026-12-09T01:39:03+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "last_activity": "2026-12-09T01:39:26+01:00",
+   "checked_at": "2026-12-09T01:39:35+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 30.058529419214636,
+   "stats_age_days": 30.060386076224624,
    "stats_stale": true
   },
   {
@@ -12989,13 +12974,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T20:31:20+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:35+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 30.058529419214636,
+   "stats_age_days": 30.060386076224624,
    "stats_stale": true
   },
   {
@@ -13006,13 +12991,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-05T14:17:45+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:35+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 30.058529419214636,
+   "stats_age_days": 30.060386076224624,
    "stats_stale": true
   },
   {
@@ -13023,13 +13008,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-09T00:16:32+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:35+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 30.058529419214636,
+   "stats_age_days": 30.060386076224624,
    "stats_stale": true
   },
   {
@@ -13039,14 +13024,14 @@
    "status": "active (user override, unproven)",
    "pnl_sol_30d": null,
    "win_rate": null,
-   "last_activity": "2026-12-09T01:38:34+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "last_activity": "2026-12-09T01:39:22+01:00",
+   "checked_at": "2026-12-09T01:39:35+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 30.058529419214636,
+   "stats_age_days": 30.060386076224624,
    "stats_stale": true
   },
   {
@@ -13057,13 +13042,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-07T17:27:54+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:35+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 30.058529419214636,
+   "stats_age_days": 30.060386076224624,
    "stats_stale": true
   },
   {
@@ -13074,13 +13059,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-09T01:18:54+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:35+01:00",
    "signalled_buys": 0,
    "copies": 2,
    "copy_pnl_sol": 0.14741643502021962,
    "copy_wins": 1,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 30.058529419214636,
+   "stats_age_days": 30.060386076224624,
    "stats_stale": true
   },
   {
@@ -13090,14 +13075,14 @@
    "status": "active (user override, unproven)",
    "pnl_sol_30d": null,
    "win_rate": null,
-   "last_activity": "2026-12-09T01:37:01+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "last_activity": "2026-12-09T01:39:28+01:00",
+   "checked_at": "2026-12-09T01:39:35+01:00",
    "signalled_buys": 7,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 30.058529419214636,
+   "stats_age_days": 30.060386076224624,
    "stats_stale": true
   },
   {
@@ -13108,13 +13093,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-09T01:38:56+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:35+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 23.138390530325747,
+   "stats_age_days": 23.140247187335735,
    "stats_stale": true
   },
   {
@@ -13125,13 +13110,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-09T01:38:30+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:35+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 23.138390530325747,
+   "stats_age_days": 23.140247187335735,
    "stats_stale": true
   },
   {
@@ -13142,13 +13127,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-09T01:37:09+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:35+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 23.138390530325747,
+   "stats_age_days": 23.140247187335735,
    "stats_stale": true
   },
   {
@@ -13159,13 +13144,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-08T23:31:33+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:35+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 23.138390530325747,
+   "stats_age_days": 23.140247187335735,
    "stats_stale": true
   },
   {
@@ -13176,13 +13161,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-09T00:15:20+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:35+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 23.138390530325747,
+   "stats_age_days": 23.140247187335735,
    "stats_stale": true
   },
   {
@@ -13192,14 +13177,14 @@
    "status": "active (user override, unproven)",
    "pnl_sol_30d": null,
    "win_rate": null,
-   "last_activity": "2026-12-09T01:09:58+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "last_activity": "2026-12-09T01:39:10+01:00",
+   "checked_at": "2026-12-09T01:39:35+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 23.138390530325747,
+   "stats_age_days": 23.140247187335735,
    "stats_stale": true
   },
   {
@@ -13210,13 +13195,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-09T00:30:16+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:35+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 23.138390530325747,
+   "stats_age_days": 23.140247187335735,
    "stats_stale": true
   },
   {
@@ -13227,13 +13212,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-09T01:26:44+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:35+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 23.138390530325747,
+   "stats_age_days": 23.140247187335735,
    "stats_stale": true
   },
   {
@@ -13244,13 +13229,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-09T01:37:09+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:35+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 23.138390530325747,
+   "stats_age_days": 23.140247187335735,
    "stats_stale": true
   },
   {
@@ -13261,13 +13246,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-09T01:12:55+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:35+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 23.138390530325747,
+   "stats_age_days": 23.140247187335735,
    "stats_stale": true
   },
   {
@@ -13277,14 +13262,14 @@
    "status": "active (user override, unproven)",
    "pnl_sol_30d": null,
    "win_rate": null,
-   "last_activity": "2026-12-09T01:35:09+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "last_activity": "2026-12-09T01:39:33+01:00",
+   "checked_at": "2026-12-09T01:39:35+01:00",
    "signalled_buys": 5,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 23.138390530325747,
+   "stats_age_days": 23.140247187335735,
    "stats_stale": true
   },
   {
@@ -13295,13 +13280,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-09T01:22:37+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:35+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 23.138390530325747,
+   "stats_age_days": 23.140247187335735,
    "stats_stale": true
   },
   {
@@ -13312,13 +13297,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-09T01:34:43+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:35+01:00",
    "signalled_buys": 0,
    "copies": 2,
    "copy_pnl_sol": -0.4262502267957922,
    "copy_wins": 1,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 23.138390530325747,
+   "stats_age_days": 23.140247187335735,
    "stats_stale": true
   },
   {
@@ -13328,14 +13313,14 @@
    "status": "active (user override, unproven)",
    "pnl_sol_30d": null,
    "win_rate": null,
-   "last_activity": "2026-12-09T01:37:16+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "last_activity": "2026-12-09T01:39:33+01:00",
+   "checked_at": "2026-12-09T01:39:35+01:00",
    "signalled_buys": 1,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 23.138390530325747,
+   "stats_age_days": 23.140247187335735,
    "stats_stale": true
   },
   {
@@ -13345,14 +13330,14 @@
    "status": "active (user override, unproven)",
    "pnl_sol_30d": null,
    "win_rate": null,
-   "last_activity": "2026-12-09T01:38:23+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
-   "signalled_buys": 18,
+   "last_activity": "2026-12-09T01:39:20+01:00",
+   "checked_at": "2026-12-09T01:39:36+01:00",
+   "signalled_buys": 19,
    "copies": 1,
    "copy_pnl_sol": -0.39156247437141256,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 23.138390530325747,
+   "stats_age_days": 23.140247187335735,
    "stats_stale": true
   },
   {
@@ -13363,13 +13348,13 @@
    "pnl_sol_30d": null,
    "win_rate": null,
    "last_activity": "2026-12-09T01:32:31+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "checked_at": "2026-12-09T01:39:36+01:00",
    "signalled_buys": 0,
    "copies": 1,
    "copy_pnl_sol": -0.5855888484177318,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 23.138390530325747,
+   "stats_age_days": 23.140247187335735,
    "stats_stale": true
   },
   {
@@ -13379,18 +13364,27 @@
    "status": "active (user override, unproven)",
    "pnl_sol_30d": null,
    "win_rate": null,
-   "last_activity": "2026-12-07T19:27:10+01:00",
-   "checked_at": "2026-12-09T01:39:04+01:00",
+   "last_activity": "2026-12-09T01:39:22+01:00",
+   "checked_at": "2026-12-09T01:39:36+01:00",
    "signalled_buys": 0,
    "copies": 0,
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 23.138390530325747,
+   "stats_age_days": 23.140247187335735,
    "stats_stale": true
   }
  ],
  "blocked": [
+  {
+   "timestamp": "2026-12-09T01:39:36+01:00",
+   "symbol": "MAXX",
+   "mint": "5XWB8TYHrnND68srdvpJMbg2uPYDFAY9yX4NmD7hpump",
+   "market_cap": 5748.28,
+   "reason": "edge filter: entry MC $6K outside $10K-$100K window",
+   "category": "edge filter",
+   "why": "Tracked wallet buy: King"
+  },
   {
    "timestamp": "2026-12-09T01:38:34+01:00",
    "symbol": "jFMmVAwP",
@@ -13831,36 +13825,9 @@
    "reason": "edge filter: entry MC $127K outside $10K-$100K window",
    "category": "edge filter",
    "why": "Tracked wallet buy: King"
-  },
-  {
-   "timestamp": "2026-12-09T00:44:28+01:00",
-   "symbol": "Clownflare",
-   "mint": "8Tb6GxQByqYfq9R4rh2F5hYPVkNtrsDERMmWXBtFpump",
-   "market_cap": 102663,
-   "reason": "edge filter: entry MC $103K outside $10K-$100K window",
-   "category": "edge filter",
-   "why": "Tracked wallet buy: Orange"
   }
  ],
  "pending": [
-  {
-   "mint": "GkUiDPJKU7pdBR7CDCqWiv868Ed7AxdnCXpG8ahhpump",
-   "wallets": [
-    "Meechie"
-   ],
-   "eligible": true,
-   "first_buy_at": "2026-12-09T01:09:39+01:00",
-   "expires_at": "2026-12-09T01:39:39+01:00"
-  },
-  {
-   "mint": "7QXTFNzxW3pygZQZ4f9bwVmPa5uVWHp21a71Qu4Bpump",
-   "wallets": [
-    "Meechie"
-   ],
-   "eligible": true,
-   "first_buy_at": "2026-12-09T01:10:10+01:00",
-   "expires_at": "2026-12-09T01:40:10+01:00"
-  },
   {
    "mint": "ExYFNTCc8SJtj46CARbcUGegsFGNRgi1HJ4gXWUZpump",
    "wallets": [
@@ -14042,15 +14009,6 @@
    "expires_at": "2026-12-09T02:06:59+01:00"
   },
   {
-   "mint": "7Nh5PMx2dfv5Vd1BsWvQKHE5s25nbuUy8h6bUfu6pump",
-   "wallets": [
-    "Shawty"
-   ],
-   "eligible": true,
-   "first_buy_at": "2026-12-09T01:37:35+01:00",
-   "expires_at": "2026-12-09T02:07:35+01:00"
-  },
-  {
    "mint": "jFMmVAwP1P6TjM91WExtvSdELZ3nnpQa6aLAiQVpump",
    "wallets": [
     "King"
@@ -14058,12 +14016,21 @@
    "eligible": true,
    "first_buy_at": "2026-12-09T01:38:23+01:00",
    "expires_at": "2026-12-09T02:08:23+01:00"
+  },
+  {
+   "mint": "5XWB8TYHrnND68srdvpJMbg2uPYDFAY9yX4NmD7hpump",
+   "wallets": [
+    "King"
+   ],
+   "eligible": true,
+   "first_buy_at": "2026-12-09T01:39:20+01:00",
+   "expires_at": "2026-12-09T02:09:20+01:00"
   }
  ],
  "health": {
-  "polls_sampled": 130,
+  "polls_sampled": 129,
   "polls_ok": 49,
-  "success_rate": 0.3769230769230769,
+  "success_rate": 0.3798449612403101,
   "rpc_ok": true,
   "wallets_due": 60,
   "wallets_skipped_by_tier": 0,
@@ -14078,22 +14045,22 @@
   "last_error": null,
   "position_monitor_alive": true,
   "last_mark": {
-   "timestamp": "2026-12-09T01:39:16+01:00",
-   "positions": 1,
+   "timestamp": "2026-12-09T01:41:56+01:00",
+   "positions": 0,
    "marked": 1,
-   "sold": 0,
+   "sold": 1,
    "stale": 0,
-   "hold_check": true,
-   "elapsed_fetch_s": 0.072,
+   "hold_check": false,
+   "elapsed_fetch_s": 0.238,
    "source": "DexScreener public API",
    "target_s": 1.0
   },
   "mark_target_s": 1.0
  },
  "risk": {
-  "open_risk_sol": 0.35009470237385143,
+  "open_risk_sol": 0,
   "open_risk_cap_sol": 2.5470060517387036,
-  "daily_realized_pnl_sol": -0.8731099389046424,
+  "daily_realized_pnl_sol": -1.689736479633199,
   "daily_loss_cap_sol": 2.5470060517387036,
   "per_trade_risk_cap_sol": 1.83,
   "max_position_pct": 10,
@@ -14101,37 +14068,37 @@
   "stop_pct": 30,
   "max_exposure_pct": 50,
   "max_open": 4,
-  "cash_sol": 14.587279265577141,
-  "deployed_sol": 1.6208088072863491,
+  "cash_sol": 15.391461532134933,
+  "deployed_sol": 0,
   "hard_rules": [
    {
     "rule": "Max 25% of portfolio and 5 SOL per trade",
-    "value": "largest 10.2% (1.62 SOL)",
+    "value": "largest 0.0% (0.00 SOL)",
     "ok": true
    },
    {
     "rule": "Max 50% exposure, max 4 open (~10% each, cap 5 SOL)",
-    "value": "10.2% \u00b7 1/4 open",
+    "value": "0.0% \u00b7 0/4 open",
     "ok": true
    },
    {
     "rule": "Daily loss limit 15%",
-    "value": "0.873 / 2.547 SOL",
+    "value": "1.690 / 2.547 SOL",
     "ok": true
    },
    {
     "rule": "Stop-loss at entry, no averaging down",
-    "value": "1/1 with stop",
+    "value": "0/0 with stop",
     "ok": true
    },
    {
     "rule": "Whale-copy exits: \u221225% stop \u00b7 sell 75% at +10% \u00b7 then 25% trail (never below entry) \u00b7 max hold 20 min (120 min after the take) \u00b7 sells when the whale group exits",
-    "value": "0/1 open",
+    "value": "0/0 open",
     "ok": true
    },
    {
     "rule": "Self-bias exits: stop at the base low (max \u221215%) \u00b7 sell 1/3 at +30% and +60%, rest at +100% \u00b7 stop to entry after +30% \u00b7 24h max \u00b7 no whale exit",
-    "value": "1/1 open",
+    "value": "0/0 open",
     "ok": true
    },
    {
@@ -14191,7 +14158,7 @@
    },
    {
     "rule": "No leverage (size \u2264 cash)",
-    "value": "cash 14.587 SOL",
+    "value": "cash 15.391 SOL",
     "ok": true
    },
    {
@@ -14205,7 +14172,7 @@
     "ok": true
    }
   ],
-  "portfolio_sol": 15.960314145989596,
+  "portfolio_sol": 15.391461532134933,
   "day_start_sol": 16.980040344924692
  },
  "recaps": [
