@@ -1,61 +1,66 @@
 {
  "paper": true,
- "generated_at": "2026-12-14T06:10:24+01:00",
- "data_asof": "2026-12-14T06:10:07+01:00",
+ "generated_at": "2026-12-14T06:10:42+01:00",
+ "data_asof": "2026-12-14T06:10:37+01:00",
  "start_sol": 20.0,
- "cash_sol": 8.217133153999846,
- "equity_sol": 9.130147948888718,
- "multiplier": 0.4565073974444359,
- "total_pnl_sol": -10.869852051111282,
- "realized_pnl_sol": -10.869852051111287,
- "wins": 12,
+ "cash_sol": 9.192296821868698,
+ "equity_sol": 9.08829761981811,
+ "multiplier": 0.45441488099090555,
+ "total_pnl_sol": -10.91170238018189,
+ "realized_pnl_sol": -10.807703178131307,
+ "wins": 13,
  "losses": 33,
- "closed_trades": 45,
- "open_positions": 1,
- "win_rate": 0.26666666666666666,
+ "closed_trades": 46,
+ "open_positions": 0,
+ "win_rate": 0.2826086956521739,
  "last_poll": {
-  "timestamp": "2026-12-14T06:10:07+01:00",
+  "timestamp": "2026-12-14T06:10:37+01:00",
   "mode": "24/7",
-  "slot": 481287527,
-  "wallets_polled": 57,
+  "slot": 481287752,
+  "wallets_polled": 60,
   "wallets_total": 60,
   "eligible_wallets": 45,
   "baseline_wallets": 0,
-  "parsed_transactions": 8,
-  "new_swap_events": 1,
-  "convergence_signals": 1,
+  "parsed_transactions": 9,
+  "new_swap_events": 2,
+  "convergence_signals": 2,
   "backlog_wallets": [
    "Ozark",
-   "Pain",
    "Ramset"
   ],
   "errors": [],
   "wallet_errors": [],
-  "wallets_due": 57,
-  "wallets_skipped_by_tier": 3,
-  "sol_usd": 57.9,
-  "market_data_at": "2026-12-14T06:09:33+01:00",
+  "wallets_due": 60,
+  "wallets_skipped_by_tier": 0,
+  "sol_usd": 57.88,
+  "market_data_at": "2026-12-14T06:10:21+01:00",
   "rpc_calls": {
    "getSlot": 1,
-   "http:solana-rpc.publicnode.com": 9,
-   "getSignaturesForAddress": 57,
-   "batch_http": 8,
-   "getTransaction": 8,
+   "http:solana-rpc.publicnode.com": 12,
+   "getSignaturesForAddress": 60,
+   "batch_http": 9,
+   "getTransaction": 9,
    "http:api.mainnet-beta.solana.com": 3,
    "DexScreener": 7,
-   "GeckoTerminal": 4
+   "GeckoTerminal": 8,
+   "RugCheck": 1,
+   "getAccountInfo": 1
   },
-  "poll_interval_s": 25,
-  "prev_cycle_s": 56.4,
+  "poll_interval_s": 35,
+  "prev_cycle_s": 25.9,
   "rpc_429s": 0,
   "self_bias": {
-   "at": "2026-12-14T06:09:33+01:00",
-   "watch": 130,
+   "at": "2026-12-14T06:10:21+01:00",
+   "watch": 129,
    "prefilter_pass": 10,
-   "candles_checked": 3,
-   "signals": 0,
+   "candles_checked": 6,
+   "signals": 1,
    "entered": [],
-   "rejected": [],
+   "rejected": [
+    {
+     "reason": "liquidity too thin: impact-fit size 0.45 SOL < 0.5 SOL minimum"
+    }
+   ],
    "skips": {
     "not a pump.fun / PumpSwap SOL pair": 6,
     "MC outside window": 64,
@@ -63,91 +68,26 @@
     "no X or Telegram": 4,
     "bonding-curve self-bias off": 37,
     "no DexScreener pair": 2,
-    "dropped: no liquidity (dead/clone pool)": 1,
     "vertical 5m": 1,
-    "candles unavailable": 1,
-    "no fresh basing breakout": 3,
-    "scan time budget": 1
-   },
-   "candle_error": "The read operation timed out"
+    "no fresh basing breakout": 5
+   }
   },
   "position_monitor": "alive",
   "last_mark": {
-   "timestamp": "2026-12-14T06:10:05+01:00",
-   "ok": false,
-   "positions": 0,
+   "timestamp": "2026-12-14T06:10:36+01:00",
+   "ok": true,
+   "positions": 1,
    "interval_target_s": 1.0,
-   "note": "idle: no open positions",
-   "elapsed_s": 0.026
+   "marked": 1,
+   "sold": 0,
+   "stale": 0,
+   "hold_check": false,
+   "elapsed_fetch_s": 0.113,
+   "source": "DexScreener public API",
+   "target_s": 1.0
   }
  },
- "positions": [
-  {
-   "mint": "AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7",
-   "symbol": "ELON",
-   "name": "Eloncoin",
-   "session": "2026-12-13",
-   "opened_at": "2026-12-14T06:10:23+01:00",
-   "quantity": 558112.4286511899,
-   "initial_quantity": 558112.4286511899,
-   "entry_mc": 92514,
-   "current_mc": 93147,
-   "entry_price_sol": 1.598306841741534e-06,
-   "entry_price_usd": 9.251e-05,
-   "peak_price_sol": 1.6091914305459572e-06,
-   "initial_cost_sol": 0.9130147948888718,
-   "remaining_cost_sol": 0.9130147948888718,
-   "realized_pnl_sol": 0,
-   "pair": "AwWtBxtzEpzps6GPE7aGHRBuULwhdZnUXSh6saWCMNUM",
-   "dex": "pumpswap",
-   "buyer_groups": {
-    "EDXHdSFdadFbYFFjxPXBqMe1kCEDFqpPu552uvp48HR8": [
-     "EDXHdSFdadFbYFFjxPXBqMe1kCEDFqpPu552uvp48HR8"
-    ]
-   },
-   "source": "whale-copy",
-   "why": "Tracked wallet buy: Clown \u00b7 Narrative 85: has X+site, image, Early entry (<$500K), clean ticker, readable name, not a copycat, theme: politics \u00b7 RugCheck 1/100, insiders/bundlers 0.3% \u00b7 SCALP: -25% stop, sell 100% at +10%, max hold 20m \u00b7 size 0.91 SOL (impact est 0.5%)",
-   "evidence": {
-    "vetting": {
-     "source": "rugcheck",
-     "rugcheck_score": 1,
-     "insider_pct": 0.28011494928191205
-    },
-    "mint_check_ts": "2026-12-14T06:10:22+01:00",
-    "impact_proxy_pct": 0.5446576166935454,
-    "curve": false,
-    "curve_impact": null
-   },
-   "mark_at": "2026-12-14T06:10:24+01:00",
-   "mark_stale": false,
-   "last_net_value_sol": 0.8770972289083678,
-   "whale_peak_bal": {
-    "EDXHdSFdadFbYFFjxPXBqMe1kCEDFqpPu552uvp48HR8": 4476140463911
-   },
-   "impact_slip": 0.005446576166935454,
-   "unrealized_pnl_sol": -0.035917565980503996,
-   "mode": "scalp",
-   "scalp_stop": 0.25,
-   "scalp_tp_frac": 1.0,
-   "stop_mc": 69385.5,
-   "stop_price_sol": 1.1987301313061505e-06,
-   "stop_pct": 25.0,
-   "trail_pct": null,
-   "peak_mc": 93144.02724029835,
-   "trail_active": false,
-   "tp_step_next": 1,
-   "remaining_pct": 100.0,
-   "tp_price_sol": 1.7581375259156877e-06,
-   "tp_mc": 101765.40000000001,
-   "last_price_usd": 9.314e-05,
-   "last_price_sol": 1.6091914305459572e-06,
-   "unrealized_pnl_pct": -3.933952240596027,
-   "stack_pct": 4.565073974444359,
-   "triggered_by": [
-    "Clown"
-   ]
-  }
- ],
+ "positions": [],
  "closed": [
   {
    "mint": "Hf7ahv1PbgxZBkg6p4cSGWxb19zBF2tnFSokUKFzpump",
@@ -4497,11 +4437,96 @@
      }
     }
    ]
+  },
+  {
+   "mint": "AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7",
+   "symbol": "ELON",
+   "name": "Eloncoin",
+   "session": "2026-12-13",
+   "opened_at": "2026-12-14T06:10:23+01:00",
+   "quantity": 0.0,
+   "initial_quantity": 558112.4286511899,
+   "entry_mc": 92514,
+   "current_mc": 103527,
+   "entry_price_sol": 1.598306841741534e-06,
+   "entry_price_usd": 9.251e-05,
+   "peak_price_sol": 1.7891097666378565e-06,
+   "initial_cost_sol": 0.9130147948888718,
+   "remaining_cost_sol": 0.0,
+   "realized_pnl_sol": 0.06214887297998073,
+   "pair": "AwWtBxtzEpzps6GPE7aGHRBuULwhdZnUXSh6saWCMNUM",
+   "dex": "pumpswap",
+   "buyer_groups": {
+    "EDXHdSFdadFbYFFjxPXBqMe1kCEDFqpPu552uvp48HR8": [
+     "EDXHdSFdadFbYFFjxPXBqMe1kCEDFqpPu552uvp48HR8"
+    ]
+   },
+   "source": "whale-copy",
+   "why": "Tracked wallet buy: Clown \u00b7 Narrative 85: has X+site, image, Early entry (<$500K), clean ticker, readable name, not a copycat, theme: politics \u00b7 RugCheck 1/100, insiders/bundlers 0.3% \u00b7 SCALP: -25% stop, sell 100% at +10%, max hold 20m \u00b7 size 0.91 SOL (impact est 0.5%)",
+   "evidence": {
+    "vetting": {
+     "source": "rugcheck",
+     "rugcheck_score": 1,
+     "insider_pct": 0.28011494928191205
+    },
+    "mint_check_ts": "2026-12-14T06:10:22+01:00",
+    "impact_proxy_pct": 0.5446576166935454,
+    "curve": false,
+    "curve_impact": null
+   },
+   "mark_at": "2026-12-14T06:10:42+01:00",
+   "mark_stale": false,
+   "last_net_value_sol": 0.9751636678688526,
+   "whale_peak_bal": {
+    "EDXHdSFdadFbYFFjxPXBqMe1kCEDFqpPu552uvp48HR8": 4476140463911
+   },
+   "impact_slip": 0.005446576166935454,
+   "unrealized_pnl_sol": 0.06214887297998073,
+   "mode": "scalp",
+   "scalp_stop": 0.25,
+   "scalp_tp_frac": 1.0,
+   "stop_mc": 69385.5,
+   "stop_price_sol": 1.1987301313061505e-06,
+   "stop_pct": 25.0,
+   "trail_pct": null,
+   "peak_mc": 103558.15080562666,
+   "trail_active": false,
+   "tp_step_next": 1,
+   "remaining_pct": 100.0,
+   "tp_price_sol": 1.7581375259156877e-06,
+   "tp_mc": 101765.40000000001,
+   "last_price_usd": 0.0001035,
+   "last_price_sol": 1.7891097666378565e-06,
+   "closed_at": "2026-12-14T06:10:42+01:00",
+   "exit_mc": 103527,
+   "close_reason": "scalp take +10%: sell 100%",
+   "exits": [
+    {
+     "timestamp": "2026-12-14T06:10:42+01:00",
+     "paper": true,
+     "action": "SELL",
+     "reason": "scalp take +10%: sell 100%",
+     "mint": "AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7",
+     "market_cap": 103527,
+     "amount_sol": 0.9751636678688526,
+     "pnl_sol": 0.06214887297998073,
+     "quantity": 558112.4286511899,
+     "partial": false,
+     "market_data_at": "2026-12-14T06:10:42+01:00",
+     "assumptions": {
+      "slippage": 0.015,
+      "curve_fee": 0,
+      "amm_fee_estimate": 0.003,
+      "stop_extra": 0,
+      "network_fee_sol_estimate": 1e-05
+     }
+    }
+   ]
   }
  ],
  "equity": [
   {
-   "timestamp": "2026-12-11T22:01:22+01:00",
+   "timestamp": "2026-12-11T22:01:49+01:00",
    "equity_sol": 9.141689091337138,
    "stale": false
   },
@@ -5146,7 +5171,7 @@
    "stale": false
   },
   {
-   "timestamp": "2026-12-13T06:10:09+01:00",
+   "timestamp": "2026-12-13T06:10:38+01:00",
    "equity_sol": 9.130147948888718,
    "stale": false
   },
@@ -8839,9 +8864,107 @@
    "timestamp": "2026-12-14T06:10:07+01:00",
    "equity_sol": 9.130147948888718,
    "stale": false
+  },
+  {
+   "timestamp": "2026-12-14T06:10:37+01:00",
+   "equity_sol": 9.08829761981811,
+   "stale": false
   }
  ],
  "decisions": [
+  {
+   "timestamp": "2026-12-14T06:10:42+01:00",
+   "paper": true,
+   "action": "SELL",
+   "reason": "scalp take +10%: sell 100%",
+   "mint": "AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7",
+   "market_cap": 103527,
+   "amount_sol": 0.9751636678688526,
+   "pnl_sol": 0.06214887297998073,
+   "quantity": 558112.4286511899,
+   "partial": false,
+   "market_data_at": "2026-12-14T06:10:42+01:00",
+   "assumptions": {
+    "slippage": 0.015,
+    "curve_fee": 0,
+    "amm_fee_estimate": 0.003,
+    "stop_extra": 0,
+    "network_fee_sol_estimate": 1e-05
+   }
+  },
+  {
+   "timestamp": "2026-12-14T06:10:37+01:00",
+   "paper": true,
+   "action": "POLL",
+   "reason": "60/60 wallets checked; 2 new swaps; 2 convergence signals",
+   "mode": "24/7",
+   "slot": 481287752,
+   "wallets_polled": 60,
+   "wallets_total": 60,
+   "eligible_wallets": 45,
+   "baseline_wallets": 0,
+   "parsed_transactions": 9,
+   "new_swap_events": 2,
+   "convergence_signals": 2,
+   "backlog_wallets": [
+    "Ozark",
+    "Ramset"
+   ],
+   "errors": [],
+   "wallet_errors": [],
+   "wallets_due": 60,
+   "wallets_skipped_by_tier": 0,
+   "sol_usd": 57.88,
+   "market_data_at": "2026-12-14T06:10:21+01:00",
+   "rpc_calls": {
+    "getSlot": 1,
+    "http:solana-rpc.publicnode.com": 12,
+    "getSignaturesForAddress": 60,
+    "batch_http": 9,
+    "getTransaction": 9,
+    "http:api.mainnet-beta.solana.com": 3,
+    "DexScreener": 7,
+    "GeckoTerminal": 8,
+    "RugCheck": 1,
+    "getAccountInfo": 1
+   },
+   "poll_interval_s": 35,
+   "prev_cycle_s": 25.9,
+   "rpc_429s": 0,
+   "self_bias": {
+    "at": "2026-12-14T06:10:21+01:00",
+    "watch": 129,
+    "prefilter_pass": 10,
+    "candles_checked": 6,
+    "signals": 1,
+    "entered": [],
+    "rejected": [
+     {
+      "reason": "liquidity too thin: impact-fit size 0.45 SOL < 0.5 SOL minimum"
+     }
+    ],
+    "skips": {
+     "not a pump.fun / PumpSwap SOL pair": 6,
+     "MC outside window": 64,
+     "pool older than 5 days": 3,
+     "no X or Telegram": 4,
+     "bonding-curve self-bias off": 37,
+     "no DexScreener pair": 2,
+     "vertical 5m": 1,
+     "no fresh basing breakout": 5
+    }
+   }
+  },
+  {
+   "timestamp": "2026-12-14T06:10:31+01:00",
+   "paper": true,
+   "action": "REJECT",
+   "reason": "liquidity too thin: impact-fit size 0.45 SOL < 0.5 SOL minimum",
+   "mint": "8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump",
+   "market_cap": 126460,
+   "why": "SELF-BIAS (no whale needed): basing breakout \u00b7 10-min base $0.00011450095-$0.00012442055 (range 9%), 1 close above the base high \u00b7 MC $126K, liquidity $45K, listed 1.3h ago \u00b7 5m +5%, 1h +37%, 24h +420% \u00b7 setup score 54",
+   "source": "self-bias"
+  },
   {
    "timestamp": "2026-12-14T06:10:23+01:00",
    "paper": true,
@@ -12772,175 +12895,6 @@
      "no fresh basing breakout": 6
     }
    }
-  },
-  {
-   "timestamp": "2026-12-14T05:35:54+01:00",
-   "paper": true,
-   "action": "POLL",
-   "reason": "60/60 wallets checked; 0 new swaps; 1 convergence signals",
-   "mode": "24/7",
-   "slot": 481278110,
-   "wallets_polled": 60,
-   "wallets_total": 60,
-   "eligible_wallets": 45,
-   "baseline_wallets": 0,
-   "parsed_transactions": 1,
-   "new_swap_events": 0,
-   "convergence_signals": 1,
-   "backlog_wallets": [
-    "Ozark"
-   ],
-   "errors": [],
-   "wallet_errors": [],
-   "wallets_due": 60,
-   "wallets_skipped_by_tier": 0,
-   "sol_usd": 57.83,
-   "market_data_at": "2026-12-14T05:35:49+01:00",
-   "rpc_calls": {
-    "getSlot": 1,
-    "http:solana-rpc.publicnode.com": 5,
-    "getSignaturesForAddress": 60,
-    "batch_http": 4,
-    "getTransaction": 1,
-    "DexScreener": 6,
-    "GeckoTerminal": 3
-   },
-   "poll_interval_s": 15,
-   "prev_cycle_s": 9.5,
-   "rpc_429s": 0,
-   "self_bias": {
-    "at": "2026-12-14T05:35:49+01:00",
-    "watch": 130,
-    "prefilter_pass": 9,
-    "candles_checked": 6,
-    "signals": 0,
-    "entered": [],
-    "rejected": [],
-    "skips": {
-     "not a pump.fun / PumpSwap SOL pair": 6,
-     "MC outside window": 64,
-     "pool older than 5 days": 3,
-     "no X or Telegram": 5,
-     "bonding-curve self-bias off": 37,
-     "no DexScreener pair": 2,
-     "vertical 5m": 1,
-     "vertical 1h": 1,
-     "no fresh basing breakout": 6
-    }
-   }
-  },
-  {
-   "timestamp": "2026-12-14T05:35:42+01:00",
-   "paper": true,
-   "action": "POLL",
-   "reason": "60/60 wallets checked; 0 new swaps; 1 convergence signals",
-   "mode": "24/7",
-   "slot": 481278041,
-   "wallets_polled": 60,
-   "wallets_total": 60,
-   "eligible_wallets": 45,
-   "baseline_wallets": 0,
-   "parsed_transactions": 2,
-   "new_swap_events": 0,
-   "convergence_signals": 1,
-   "backlog_wallets": [
-    "Ozark"
-   ],
-   "errors": [],
-   "wallet_errors": [],
-   "wallets_due": 60,
-   "wallets_skipped_by_tier": 0,
-   "sol_usd": 57.83,
-   "market_data_at": "2026-12-14T05:35:35+01:00",
-   "rpc_calls": {
-    "getSlot": 1,
-    "http:solana-rpc.publicnode.com": 5,
-    "getSignaturesForAddress": 60,
-    "batch_http": 4,
-    "getTransaction": 2,
-    "http:api.mainnet-beta.solana.com": 1,
-    "DexScreener": 6,
-    "GeckoTerminal": 4
-   },
-   "poll_interval_s": 15,
-   "prev_cycle_s": 2.2,
-   "rpc_429s": 0,
-   "self_bias": {
-    "at": "2026-12-14T05:35:35+01:00",
-    "watch": 130,
-    "prefilter_pass": 9,
-    "candles_checked": 6,
-    "signals": 0,
-    "entered": [],
-    "rejected": [],
-    "skips": {
-     "not a pump.fun / PumpSwap SOL pair": 6,
-     "MC outside window": 64,
-     "pool older than 5 days": 3,
-     "no X or Telegram": 5,
-     "bonding-curve self-bias off": 37,
-     "no DexScreener pair": 2,
-     "vertical 5m": 1,
-     "vertical 1h": 1,
-     "no fresh basing breakout": 6
-    }
-   }
-  },
-  {
-   "timestamp": "2026-12-14T05:35:19+01:00",
-   "paper": true,
-   "action": "POLL",
-   "reason": "60/60 wallets checked; 0 new swaps; 1 convergence signals",
-   "mode": "24/7",
-   "slot": 481277969,
-   "wallets_polled": 60,
-   "wallets_total": 60,
-   "eligible_wallets": 45,
-   "baseline_wallets": 0,
-   "parsed_transactions": 1,
-   "new_swap_events": 0,
-   "convergence_signals": 1,
-   "backlog_wallets": [
-    "Ozark",
-    "Ramset"
-   ],
-   "errors": [],
-   "wallet_errors": [],
-   "wallets_due": 60,
-   "wallets_skipped_by_tier": 0,
-   "sol_usd": 57.83,
-   "market_data_at": "2026-12-14T05:35:19+01:00",
-   "rpc_calls": {
-    "getSlot": 1,
-    "http:solana-rpc.publicnode.com": 5,
-    "getSignaturesForAddress": 60,
-    "batch_http": 4,
-    "getTransaction": 1,
-    "DexScreener": 6
-   },
-   "poll_interval_s": 15,
-   "prev_cycle_s": 9.2,
-   "rpc_429s": 0,
-   "self_bias": {
-    "at": "2026-12-14T05:35:19+01:00",
-    "watch": 129,
-    "prefilter_pass": 9,
-    "candles_checked": 6,
-    "signals": 0,
-    "entered": [],
-    "rejected": [],
-    "skips": {
-     "not a pump.fun / PumpSwap SOL pair": 6,
-     "MC outside window": 64,
-     "pool older than 5 days": 3,
-     "no X or Telegram": 5,
-     "bonding-curve self-bias off": 36,
-     "no DexScreener pair": 2,
-     "vertical 5m": 1,
-     "vertical 1h": 1,
-     "no fresh basing breakout": 6
-    }
-   }
   }
  ],
  "wallets": [
@@ -13743,7 +13697,7 @@
     "same_block_buy_sell": 0,
     "sample_holds_s": []
    },
-   "poll_tier": 2
+   "poll_tier": 1
   },
   {
    "label": "Monki",
@@ -13895,7 +13849,7 @@
      59
     ]
    },
-   "poll_tier": 2
+   "poll_tier": 1
   },
   {
    "label": "Vein",
@@ -14008,7 +13962,7 @@
      162
     ]
    },
-   "poll_tier": 2
+   "poll_tier": 1
   },
   {
    "label": "Beaver",
@@ -16625,32 +16579,71 @@
    "peak_price_sol": 5.15009543640465e-07,
    "trail_active": false,
    "partials": []
+  },
+  {
+   "id": "AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7|2026-12-14T06:10:23+01:00",
+   "symbol": "ELON",
+   "name": "Eloncoin",
+   "mint": "AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7",
+   "opened_at": "2026-12-14T06:10:23+01:00",
+   "closed_at": "2026-12-14T06:10:42+01:00",
+   "hold_s": 19.0,
+   "entry_mc": 92514,
+   "exit_mc": 103527,
+   "entry_price_sol": 1.598306841741534e-06,
+   "entry_price_usd": 9.251e-05,
+   "pair": "AwWtBxtzEpzps6GPE7aGHRBuULwhdZnUXSh6saWCMNUM",
+   "dex": "pumpswap",
+   "cost_sol": 0.9130147948888718,
+   "pnl_sol": 0.06214887297998073,
+   "pnl_pct": 6.806995168960567,
+   "exit_reason": "scalp take +10%: sell 100%",
+   "exit_category": "scalp take",
+   "triggered_by": [
+    "Clown"
+   ],
+   "why": "Tracked wallet buy: Clown \u00b7 Narrative 85: has X+site, image, Early entry (<$500K), clean ticker, readable name, not a copycat, theme: politics \u00b7 RugCheck 1/100, insiders/bundlers 0.3% \u00b7 SCALP: -25% stop, sell 100% at +10%, max hold 20m \u00b7 size 0.91 SOL (impact est 0.5%)",
+   "session": "2026-12-13",
+   "initials_out": false,
+   "mode": "scalp",
+   "source": "whale-copy",
+   "stop_price_sol": 1.1987301313061505e-06,
+   "stop_mc": 69385.5,
+   "peak_price_sol": 1.7891097666378565e-06,
+   "trail_active": false,
+   "partials": []
   }
  ],
  "stats": {
   "tonight": {
-   "trades": 0,
-   "realized_pnl_sol": 0,
-   "wins": 0,
+   "trades": 1,
+   "realized_pnl_sol": 0.06214887297998073,
+   "wins": 1,
    "losses": 0,
-   "win_rate": null,
+   "win_rate": 1.0,
    "profit_factor": null,
-   "avg_win_sol": null,
+   "avg_win_sol": 0.06214887297998073,
    "avg_loss_sol": null,
-   "best": null,
-   "worst": null,
+   "best": {
+    "symbol": "ELON",
+    "pnl_sol": 0.06214887297998073
+   },
+   "worst": {
+    "symbol": "ELON",
+    "pnl_sol": 0.06214887297998073
+   },
    "max_drawdown_sol": 0,
-   "streak": 0,
-   "unrealized_pnl_sol": -0.035917565980503996
+   "streak": 1,
+   "unrealized_pnl_sol": 0
   },
   "7d": {
-   "trades": 38,
-   "realized_pnl_sol": -9.191825270506229,
-   "wins": 10,
+   "trades": 39,
+   "realized_pnl_sol": -9.129676397526248,
+   "wins": 11,
    "losses": 28,
-   "win_rate": 0.2631578947368421,
-   "profit_factor": 0.20427326961869027,
-   "avg_win_sol": 0.23596595792003222,
+   "win_rate": 0.28205128205128205,
+   "profit_factor": 0.20965343275690013,
+   "avg_win_sol": 0.22016440474366392,
    "avg_loss_sol": -0.4125530303466625,
    "best": {
     "symbol": "SHIPORDIE",
@@ -16661,17 +16654,17 @@
     "pnl_sol": -1.9026603305912135
    },
    "max_drawdown_sol": 9.510093651334358,
-   "streak": -1,
-   "unrealized_pnl_sol": -0.035917565980503996
+   "streak": 1,
+   "unrealized_pnl_sol": 0
   },
   "all": {
-   "trades": 45,
-   "realized_pnl_sol": -10.869852051111287,
-   "wins": 12,
+   "trades": 46,
+   "realized_pnl_sol": -10.807703178131307,
+   "wins": 13,
    "losses": 33,
-   "win_rate": 0.26666666666666666,
-   "profit_factor": 0.2048520313482185,
-   "avg_win_sol": 0.23336445551765897,
+   "win_rate": 0.2826086956521739,
+   "profit_factor": 0.2093983259869737,
+   "avg_win_sol": 0.22019402609168373,
    "avg_loss_sol": -0.4142492581007029,
    "best": {
     "symbol": "SHIPORDIE",
@@ -16682,8 +16675,8 @@
     "pnl_sol": -1.9026603305912135
    },
    "max_drawdown_sol": 10.869852051111287,
-   "streak": -1,
-   "unrealized_pnl_sol": -0.035917565980503996
+   "streak": 1,
+   "unrealized_pnl_sol": 0
   }
  },
  "whales": [
@@ -16701,7 +16694,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-10-25T22:20:00+01:00",
-   "stats_age_days": 49.32667433443445,
+   "stats_age_days": 49.3268855238016,
    "stats_stale": true
   },
   {
@@ -16718,7 +16711,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-10-25T22:20:00+01:00",
-   "stats_age_days": 49.32667433443445,
+   "stats_age_days": 49.3268855238016,
    "stats_stale": true
   },
   {
@@ -16735,7 +16728,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-10-25T22:20:00+01:00",
-   "stats_age_days": 49.32667433443445,
+   "stats_age_days": 49.3268855238016,
    "stats_stale": true
   },
   {
@@ -16752,7 +16745,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-10-25T22:20:00+01:00",
-   "stats_age_days": 49.32667433443445,
+   "stats_age_days": 49.3268855238016,
    "stats_stale": true
   },
   {
@@ -16769,7 +16762,7 @@
    "copy_pnl_sol": -0.6804688737594762,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 35.29542433443445,
+   "stats_age_days": 35.2956355238016,
    "stats_stale": true
   },
   {
@@ -16786,7 +16779,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 35.29542433443445,
+   "stats_age_days": 35.2956355238016,
    "stats_stale": true
   },
   {
@@ -16803,7 +16796,7 @@
    "copy_pnl_sol": -0.3651244491871291,
    "copy_wins": 1,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 35.29542433443445,
+   "stats_age_days": 35.2956355238016,
    "stats_stale": true
   },
   {
@@ -16820,7 +16813,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 35.29542433443445,
+   "stats_age_days": 35.2956355238016,
    "stats_stale": true
   },
   {
@@ -16837,7 +16830,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 35.29542433443445,
+   "stats_age_days": 35.2956355238016,
    "stats_stale": true
   },
   {
@@ -16854,7 +16847,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 35.29542433443445,
+   "stats_age_days": 35.2956355238016,
    "stats_stale": true
   },
   {
@@ -16871,7 +16864,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 35.29542433443445,
+   "stats_age_days": 35.2956355238016,
    "stats_stale": true
   },
   {
@@ -16888,7 +16881,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 35.29542433443445,
+   "stats_age_days": 35.2956355238016,
    "stats_stale": true
   },
   {
@@ -16905,7 +16898,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 35.29542433443445,
+   "stats_age_days": 35.2956355238016,
    "stats_stale": true
   },
   {
@@ -16922,7 +16915,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 35.29542433443445,
+   "stats_age_days": 35.2956355238016,
    "stats_stale": true
   },
   {
@@ -16939,7 +16932,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 35.29542433443445,
+   "stats_age_days": 35.2956355238016,
    "stats_stale": true
   },
   {
@@ -16956,7 +16949,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 35.29542433443445,
+   "stats_age_days": 35.2956355238016,
    "stats_stale": true
   },
   {
@@ -16973,7 +16966,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 35.29542433443445,
+   "stats_age_days": 35.2956355238016,
    "stats_stale": true
   },
   {
@@ -16990,7 +16983,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 35.29542433443445,
+   "stats_age_days": 35.2956355238016,
    "stats_stale": true
   },
   {
@@ -17007,7 +17000,7 @@
    "copy_pnl_sol": -0.08816194494308394,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 35.29542433443445,
+   "stats_age_days": 35.2956355238016,
    "stats_stale": true
   },
   {
@@ -17024,7 +17017,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 35.29542433443445,
+   "stats_age_days": 35.2956355238016,
    "stats_stale": true
   },
   {
@@ -17041,7 +17034,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:05:00+01:00",
-   "stats_age_days": 35.29542433443445,
+   "stats_age_days": 35.2956355238016,
    "stats_stale": true
   },
   {
@@ -17075,7 +17068,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:40:00+01:00",
-   "stats_age_days": 35.27111877887889,
+   "stats_age_days": 35.27132996824604,
    "stats_stale": true
   },
   {
@@ -17092,7 +17085,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:40:00+01:00",
-   "stats_age_days": 35.27111877887889,
+   "stats_age_days": 35.27132996824604,
    "stats_stale": true
   },
   {
@@ -17109,7 +17102,7 @@
    "copy_pnl_sol": 0.27243485505742127,
    "copy_wins": 1,
    "stats_asof": "2026-11-08T23:40:00+01:00",
-   "stats_age_days": 35.27111877887889,
+   "stats_age_days": 35.27132996824604,
    "stats_stale": true
   },
   {
@@ -17126,7 +17119,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-08T23:40:00+01:00",
-   "stats_age_days": 35.27111877887889,
+   "stats_age_days": 35.27132996824604,
    "stats_stale": true
   },
   {
@@ -17143,7 +17136,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 35.246813223323336,
+   "stats_age_days": 35.247024412690486,
    "stats_stale": true
   },
   {
@@ -17160,7 +17153,7 @@
    "copy_pnl_sol": 0.3712333973291695,
    "copy_wins": 1,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 35.246813223323336,
+   "stats_age_days": 35.247024412690486,
    "stats_stale": true
   },
   {
@@ -17177,7 +17170,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 35.246813223323336,
+   "stats_age_days": 35.247024412690486,
    "stats_stale": true
   },
   {
@@ -17194,7 +17187,7 @@
    "copy_pnl_sol": -0.3216394265276433,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 35.246813223323336,
+   "stats_age_days": 35.247024412690486,
    "stats_stale": true
   },
   {
@@ -17211,7 +17204,7 @@
    "copy_pnl_sol": -0.6550642585353933,
    "copy_wins": 1,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 35.246813223323336,
+   "stats_age_days": 35.247024412690486,
    "stats_stale": true
   },
   {
@@ -17228,7 +17221,7 @@
    "copy_pnl_sol": 0.22586027238171308,
    "copy_wins": 1,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 35.246813223323336,
+   "stats_age_days": 35.247024412690486,
    "stats_stale": true
   },
   {
@@ -17245,7 +17238,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 35.246813223323336,
+   "stats_age_days": 35.247024412690486,
    "stats_stale": true
   },
   {
@@ -17262,7 +17255,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 35.246813223323336,
+   "stats_age_days": 35.247024412690486,
    "stats_stale": true
   },
   {
@@ -17279,7 +17272,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 35.246813223323336,
+   "stats_age_days": 35.247024412690486,
    "stats_stale": true
   },
   {
@@ -17296,7 +17289,7 @@
    "copy_pnl_sol": 0.05975482936605725,
    "copy_wins": 1,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 35.246813223323336,
+   "stats_age_days": 35.247024412690486,
    "stats_stale": true
   },
   {
@@ -17313,7 +17306,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 35.246813223323336,
+   "stats_age_days": 35.247024412690486,
    "stats_stale": true
   },
   {
@@ -17330,7 +17323,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 35.246813223323336,
+   "stats_age_days": 35.247024412690486,
    "stats_stale": true
   },
   {
@@ -17347,7 +17340,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 35.246813223323336,
+   "stats_age_days": 35.247024412690486,
    "stats_stale": true
   },
   {
@@ -17364,7 +17357,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 35.246813223323336,
+   "stats_age_days": 35.247024412690486,
    "stats_stale": true
   },
   {
@@ -17381,7 +17374,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 35.246813223323336,
+   "stats_age_days": 35.247024412690486,
    "stats_stale": true
   },
   {
@@ -17395,10 +17388,10 @@
    "checked_at": "2026-12-14T06:10:19+01:00",
    "signalled_buys": 3,
    "copies": 3,
-   "copy_pnl_sol": 0.11149886903971562,
-   "copy_wins": 1,
+   "copy_pnl_sol": 0.20956530800020035,
+   "copy_wins": 2,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 35.246813223323336,
+   "stats_age_days": 35.247024412690486,
    "stats_stale": true
   },
   {
@@ -17415,7 +17408,7 @@
    "copy_pnl_sol": -0.5925230177142333,
    "copy_wins": 0,
    "stats_asof": "2026-11-09T00:15:00+01:00",
-   "stats_age_days": 35.246813223323336,
+   "stats_age_days": 35.247024412690486,
    "stats_stale": true
   },
   {
@@ -17432,7 +17425,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 28.326674334434447,
+   "stats_age_days": 28.3268855238016,
    "stats_stale": true
   },
   {
@@ -17449,7 +17442,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 28.326674334434447,
+   "stats_age_days": 28.3268855238016,
    "stats_stale": true
   },
   {
@@ -17466,7 +17459,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 28.326674334434447,
+   "stats_age_days": 28.3268855238016,
    "stats_stale": true
   },
   {
@@ -17483,7 +17476,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 28.326674334434447,
+   "stats_age_days": 28.3268855238016,
    "stats_stale": true
   },
   {
@@ -17500,7 +17493,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 28.326674334434447,
+   "stats_age_days": 28.3268855238016,
    "stats_stale": true
   },
   {
@@ -17517,7 +17510,7 @@
    "copy_pnl_sol": 0.03766342902180242,
    "copy_wins": 1,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 28.326674334434447,
+   "stats_age_days": 28.3268855238016,
    "stats_stale": true
   },
   {
@@ -17534,7 +17527,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 28.326674334434447,
+   "stats_age_days": 28.3268855238016,
    "stats_stale": true
   },
   {
@@ -17551,7 +17544,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 28.326674334434447,
+   "stats_age_days": 28.3268855238016,
    "stats_stale": true
   },
   {
@@ -17568,7 +17561,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 28.326674334434447,
+   "stats_age_days": 28.3268855238016,
    "stats_stale": true
   },
   {
@@ -17585,7 +17578,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 28.326674334434447,
+   "stats_age_days": 28.3268855238016,
    "stats_stale": true
   },
   {
@@ -17602,7 +17595,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 28.326674334434447,
+   "stats_age_days": 28.3268855238016,
    "stats_stale": true
   },
   {
@@ -17619,7 +17612,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 28.326674334434447,
+   "stats_age_days": 28.3268855238016,
    "stats_stale": true
   },
   {
@@ -17636,7 +17629,7 @@
    "copy_pnl_sol": -0.4262502267957922,
    "copy_wins": 1,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 28.326674334434447,
+   "stats_age_days": 28.3268855238016,
    "stats_stale": true
   },
   {
@@ -17653,7 +17646,7 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 28.326674334434447,
+   "stats_age_days": 28.3268855238016,
    "stats_stale": true
   },
   {
@@ -17670,7 +17663,7 @@
    "copy_pnl_sol": -0.3119097789226368,
    "copy_wins": 1,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 28.326674334434447,
+   "stats_age_days": 28.3268855238016,
    "stats_stale": true
   },
   {
@@ -17687,7 +17680,7 @@
    "copy_pnl_sol": -0.5855888484177318,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 28.326674334434447,
+   "stats_age_days": 28.3268855238016,
    "stats_stale": true
   },
   {
@@ -17704,11 +17697,20 @@
    "copy_pnl_sol": 0,
    "copy_wins": 0,
    "stats_asof": "2026-11-15T22:20:00+01:00",
-   "stats_age_days": 28.326674334434447,
+   "stats_age_days": 28.3268855238016,
    "stats_stale": true
   }
  ],
  "blocked": [
+  {
+   "timestamp": "2026-12-14T06:10:31+01:00",
+   "symbol": "BCAT",
+   "mint": "8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump",
+   "market_cap": 126460,
+   "reason": "liquidity too thin: impact-fit size 0.45 SOL < 0.5 SOL minimum",
+   "category": "impact >3%",
+   "why": "SELF-BIAS (no whale needed): basing breakout \u00b7 10-min base $0.00011450095-$0.00012442055 (range 9%), 1 close above the base high \u00b7 MC $126K, liquidity $45K, listed 1.3h ago \u00b7 5m +5%, 1h +37%, 24h +420% \u00b7 setup score 54"
+  },
   {
    "timestamp": "2026-12-14T06:09:33+01:00",
    "symbol": "PO",
@@ -17938,15 +17940,14 @@
   }
  ],
  "health": {
-  "polls_sampled": 180,
+  "polls_sampled": 178,
   "polls_ok": 46,
-  "success_rate": 0.25555555555555554,
+  "success_rate": 0.25842696629213485,
   "rpc_ok": true,
-  "wallets_due": 57,
-  "wallets_skipped_by_tier": 3,
+  "wallets_due": 60,
+  "wallets_skipped_by_tier": 0,
   "backlog_wallets": [
    "Ozark",
-   "Pain",
    "Ramset"
   ],
   "dexscreener_ok": true,
@@ -17957,22 +17958,22 @@
   "last_error": null,
   "position_monitor_alive": true,
   "last_mark": {
-   "timestamp": "2026-12-14T06:10:24+01:00",
-   "positions": 1,
+   "timestamp": "2026-12-14T06:10:42+01:00",
+   "positions": 0,
    "marked": 1,
-   "sold": 0,
+   "sold": 1,
    "stale": 0,
    "hold_check": false,
-   "elapsed_fetch_s": 0.119,
+   "elapsed_fetch_s": 0.233,
    "source": "DexScreener public API",
    "target_s": 1.0
   },
   "mark_target_s": 1.0
  },
  "risk": {
-  "open_risk_sol": 0.28851267518488355,
+  "open_risk_sol": 0,
   "open_risk_cap_sol": 1.3695221923333076,
-  "daily_realized_pnl_sol": 0,
+  "daily_realized_pnl_sol": 0.06214887297998073,
   "daily_loss_cap_sol": 1.3695221923333076,
   "per_trade_risk_cap_sol": 1.83,
   "max_position_pct": 10,
@@ -17980,17 +17981,17 @@
   "stop_pct": 30,
   "max_exposure_pct": 50,
   "max_open": 4,
-  "cash_sol": 8.217133153999846,
-  "deployed_sol": 0.9130147948888718,
+  "cash_sol": 9.192296821868698,
+  "deployed_sol": 0,
   "hard_rules": [
    {
     "rule": "Max 25% of portfolio and 5 SOL per trade",
-    "value": "largest 10.0% (0.91 SOL)",
+    "value": "largest 0.0% (0.00 SOL)",
     "ok": true
    },
    {
     "rule": "Max 50% exposure, max 4 open (~10% each, cap 5 SOL)",
-    "value": "10.0% \u00b7 1/4 open",
+    "value": "0.0% \u00b7 0/4 open",
     "ok": true
    },
    {
@@ -18000,17 +18001,17 @@
    },
    {
     "rule": "Stop-loss at entry, no averaging down",
-    "value": "1/1 with stop",
+    "value": "0/0 with stop",
     "ok": true
    },
    {
     "rule": "Whale-copy exits (10 Dec win-rate change): \u221225% stop \u00b7 sell 100% at +10%, max hold 20m \u00b7 sells when the whale group exits",
-    "value": "1/1 open",
+    "value": "0/0 open",
     "ok": true
    },
    {
     "rule": "Self-bias exits (10 Dec win-rate change): stop at the base low (max \u221215%) \u00b7 sell 50% at +15%, then stop locks at entry +5%, 25% at +40%, rest at +100% \u00b7 24h max \u00b7 no whale exit",
-    "value": "0/1 open",
+    "value": "0/0 open",
     "ok": true
    },
    {
@@ -18070,7 +18071,7 @@
    },
    {
     "rule": "No leverage (size \u2264 cash)",
-    "value": "cash 8.217 SOL",
+    "value": "cash 9.192 SOL",
     "ok": true
    },
    {
@@ -18080,11 +18081,11 @@
    },
    {
     "rule": "All data sources healthy & consistent",
-    "value": "OK \u00b7 backlog blocks only signals from Ozark, Pain, Ramset",
+    "value": "OK \u00b7 backlog blocks only signals from Ozark, Ramset",
     "ok": true
    }
   ],
-  "portfolio_sol": 9.094230382908215,
+  "portfolio_sol": 9.192296821868698,
   "day_start_sol": 9.130147948888718
  },
  "recaps": [
